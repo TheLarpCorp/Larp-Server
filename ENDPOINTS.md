@@ -1,23 +1,23 @@
 # Larpify server endpoints
 
-Server laptop: **192.168.1.5**. Everything is reachable from the home network only (Windows firewall: Private profile, LocalSubnet).
+Server laptop: **<server-ip>**. Everything is reachable from the home network only (Windows firewall: Private profile, LocalSubnet).
 Last checked 2026-12-04.
 
 > This file contains LAN passwords. Keep it out of any public repo.
 
 | Service | Base URL | Auth |
 |---|---|---|
-| ytm-recs (YouTube Music recommendations + downloads) | `http://192.168.1.5:4610` | none |
-| Navidrome (your library, Subsonic API) | `http://192.168.1.5:4533/rest/` | `admin` / `<your-password>` |
-| Lidarr (album requests) | `http://192.168.1.5:8686/api/v1` | header `X-Api-Key` |
-| Prowlarr (indexers, web UI) | `http://192.168.1.5:9697` | none from the LAN |
-| Deluge (torrents, web UI) | `http://192.168.1.5:8113` | password `<your-password>` |
+| ytm-recs (YouTube Music recommendations + downloads) | `http://<server-ip>:4610` | none |
+| Navidrome (your library, Subsonic API) | `http://<server-ip>:4533/rest/` | `admin` / `<your-password>` |
+| Lidarr (album requests) | `http://<server-ip>:8686/api/v1` | header `X-Api-Key` |
+| Prowlarr (indexers, web UI) | `http://<server-ip>:9697` | none from the LAN |
+| Deluge (torrents, web UI) | `http://<server-ip>:8113` | password `<your-password>` |
 
 ---
 
 ## 1. ytm-recs: port 4610
 
-Base: `http://192.168.1.5:4610`. No login. Signed in to YouTube Music to your account (browser-cookie mode).
+Base: `http://<server-ip>:4610`. No login. Signed in to YouTube Music to your account (browser-cookie mode).
 
 ### Status and sign-in
 
@@ -96,7 +96,7 @@ Files land in `D:\media\data\music\Album Artist\Album (Year)\NN - Title.opus` wi
 
 ## 2. Navidrome: port 4533 (Subsonic API)
 
-Base: `http://192.168.1.5:4533/rest/`. Navidrome 0.65.0, OpenSubsonic. Web UI: `http://192.168.1.5:4533`.
+Base: `http://<server-ip>:4533/rest/`. Navidrome 0.65.0, OpenSubsonic. Web UI: `http://<server-ip>:4533`.
 
 Every call takes:
 
@@ -137,7 +137,7 @@ Library folder: `D:\media\data\music` (own scan every hour, plus a rescan after 
 
 ## 3. Lidarr: port 8686
 
-Base: `http://192.168.1.5:8686/api/v1`. Header: `X-Api-Key: <ApiKey>`, from the `<ApiKey>` line in `D:\media\config\lidarr\config.xml`. Lidarr 3.2.1.5196 (develop).
+Base: `http://<server-ip>:8686/api/v1`. Header: `X-Api-Key: <ApiKey>`, from the `<ApiKey>` line in `D:\media\config\lidarr\config.xml`. Lidarr 3.2.1.5196 (develop).
 
 Endpoints used on this server:
 
@@ -163,9 +163,9 @@ Notes:
 
 | App | URL | Login |
 |---|---|---|
-| Prowlarr | `http://192.168.1.5:9697` | none from the LAN |
-| Deluge | `http://192.168.1.5:8113` | password `<your-password>` |
-| Lidarr | `http://192.168.1.5:8686` | none from the LAN |
+| Prowlarr | `http://<server-ip>:9697` | none from the LAN |
+| Deluge | `http://<server-ip>:8113` | password `<your-password>` |
+| Lidarr | `http://<server-ip>:8686` | none from the LAN |
 
 Ports 9696, 8112 and 58846 on this laptop belong to a separate media setup (another Prowlarr and Deluge). Don't use them for Larpify.
 
