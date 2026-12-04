@@ -1,0 +1,50 @@
+# Copy to config.toml (next to where the service runs, or point YTM_RECS_CONFIG at it).
+
+[auth]
+# "oauth"     : your Google account via the device-code flow (needs client_id/client_secret below)
+# "browser"   : browser.json made with `ytmusicapi browser` (fallback if OAuth is rejected)
+# "anonymous" : no account; radio/search/home/moods still work, no personal mixes, history or ratings
+mode = "anonymous"
+# Your own Google Cloud OAuth client ("TVs and Limited Input devices"). See README.
+client_id = ""
+client_secret = ""
+
+[paths]
+# oauth.json, browser.json and plays.sqlite3 live here. Relative paths are relative to this file.
+config_dir = "D:/media/config/ytm-recs"
+
+[server]
+host = "0.0.0.0"   # LAN; use 127.0.0.1 to keep it on this machine
+port = 4610
+
+[features]
+# Report plays (>= 30 s) to your YT Music history so its recommendations keep learning. Needs oauth/browser.
+add_to_history = false
+
+[ytmusic]
+language = "en"
+location = ""                # e.g. "IN"; empty = decided by YouTube
+min_request_interval_s = 0.25
+
+[cache]
+ttl_s = 1800                 # home, moods, mixes
+
+[download]
+music_dir = "D:/media/data/music"                 # Navidrome's MusicFolder
+temp_dir = "D:/media/data/ondemand/cache/ytm-dl"  # same drive, so the final move is instant
+ffmpeg_path = ""   # empty = find ffmpeg on PATH
+node_path = ""     # empty = find node.exe; yt-dlp uses it as the JavaScript runtime for YouTube
+auto_download_radio = true   # every track /radio and /radio/more return is queued for download right away
+
+[navidrome]
+# After each finished download job, ask Navidrome to rescan (Subsonic startScan). Empty user = skip;
+# Navidrome then picks the files up at its own ScanSchedule.
+url = "http://127.0.0.1:4533"
+user = ""
+password = ""
+
+[rules]
+recent_hours = 3             # never repeat a track played in this window
+skip_seconds = 30            # a play shorter than this is a skip
+track_skip_limit = 2         # drop a track after this many skips (ever)
+artist_skip_limit = 3        # drop an artist for the rest of the service run after this many skips

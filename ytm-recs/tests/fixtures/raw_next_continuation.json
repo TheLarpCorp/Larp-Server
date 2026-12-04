@@ -1,0 +1,1918 @@
+{
+ "continuationContents": {
+  "playlistPanelContinuation": {
+   "contents": [
+    {
+     "playlistPanelVideoRenderer": {
+      "title": {
+       "runs": [
+        {
+         "text": "Michael Jackson, Rihanna - Wanna Be Startin' Somethin' | Don't Stop The Music (Mash-Up)"
+        }
+       ]
+      },
+      "longBylineText": {
+       "runs": [
+        {
+         "text": "Alex Wisecup Music",
+         "navigationEndpoint": {
+          "clickTrackingParams": "CJIHEMggGAAiEwjEh-GHrrmYAxUP0BsAHXM3GyTKAQSey_At",
+          "browseEndpoint": {
+           "browseId": "UC5HrA2z0bcvryDzR_5A65OQ",
+           "browseEndpointContextSupportedConfigs": {
+            "browseEndpointContextMusicConfig": {
+             "pageType": "MUSIC_PAGE_TYPE_USER_CHANNEL"
+            }
+           }
+          }
+         }
+        },
+        {
+         "text": " • "
+        },
+        {
+         "text": "1.8M views"
+        },
+        {
+         "text": " • "
+        },
+        {
+         "text": "26K likes"
+        }
+       ]
+      },
+      "thumbnail": {
+       "thumbnails": [
+        {
+         "url": "https://i.ytimg.com/vi/TJGRojyelNY/hqdefault.jpg?sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg&rs=AMzJL3k8DssDG_ZMmMczXsGBgbeKpzf5DA",
+         "width": 400,
+         "height": 225
+        },
+        {
+         "url": "https://i.ytimg.com/vi/TJGRojyelNY/hq720.jpg?sqp=-oaymwEKCKAGEMIDIABIWg&rs=AMzJL3npWIwQ42ju6erJwFum61mrcvz_2w",
+         "width": 800,
+         "height": 450
+        },
+        {
+         "url": "https://i.ytimg.com/vi/TJGRojyelNY/hq720.jpg?sqp=-oaymwEKCNUGEN8DIABIWg&rs=AMzJL3kF-U1As3ZdpwqY-5Ffyqf12-8HmA",
+         "width": 853,
+         "height": 479
+        }
+       ]
+      },
+      "lengthText": {
+       "runs": [
+        {
+         "text": "2:16"
+        }
+       ],
+       "accessibility": {
+        "accessibilityData": {
+         "label": "2 minutes, 16 seconds"
+        }
+       }
+      },
+      "selected": false,
+      "navigationEndpoint": {
+       "clickTrackingParams": "CJIHEMggGAAiEwjEh-GHrrmYAxUP0BsAHXM3GyQyA0JGYUjWqfrko7TkyEyaAQUIDBD4HcoBBJ7L8C0=",
+       "watchEndpoint": {
+        "videoId": "TJGRojyelNY",
+        "playlistId": "RDAMVMJb6gcoR266U",
+        "index": 50,
+        "params": "OAHyAQIIAQ%3D%3D",
+        "playerParams": "8AUBygYQOEM1RkFFNkIxNjQ4MTNDOLAIAg%3D%3D",
+        "playlistSetVideoId": "8C5FAE6B164813C8",
+        "loggingContext": {
+         "vssLoggingContext": {
+          "serializedContextData": "GhFSREFNVk1KYjZnY29SMjY2VQ%3D%3D"
+         }
+        },
+        "watchEndpointMusicSupportedConfigs": {
+         "watchEndpointMusicConfig": {
+          "hasPersistentPlaylistPanel": true,
+          "musicVideoType": "MUSIC_VIDEO_TYPE_UGC"
+         }
+        }
+       }
+      },
+      "videoId": "TJGRojyelNY",
+      "shortBylineText": {
+       "runs": [
+        {
+         "text": "Alex Wisecup Music"
+        }
+       ]
+      },
+      "trackingParams": "CJIHEMggGAAiEwjEh-GHrrmYAxUP0BsAHXM3GyQ=",
+      "menu": {
+       "menuRenderer": {
+        "items": [
+         {
+          "menuNavigationItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Start mix"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "MIX"
+           },
+           "navigationEndpoint": {
+            "clickTrackingParams": "CKEHEJvzBRgAIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "watchEndpoint": {
+             "videoId": "TJGRojyelNY",
+             "playlistId": "RDAMVMTJGRojyelNY",
+             "params": "wAEB",
+             "loggingContext": {
+              "vssLoggingContext": {
+               "serializedContextData": "GhFSREFNVk1USkdSb2p5ZWxOWQ%3D%3D"
+              }
+             },
+             "watchEndpointMusicSupportedConfigs": {
+              "watchEndpointMusicConfig": {
+               "musicVideoType": "MUSIC_VIDEO_TYPE_UGC"
+              }
+             }
+            }
+           },
+           "trackingParams": "CKEHEJvzBRgAIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuServiceItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Play next"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "QUEUE_PLAY_NEXT"
+           },
+           "serviceEndpoint": {
+            "clickTrackingParams": "CJ8HEL7uBRgBIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "queueAddEndpoint": {
+             "queueTarget": {
+              "videoId": "TJGRojyelNY",
+              "onEmptyQueue": {
+               "clickTrackingParams": "CJ8HEL7uBRgBIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+               "watchEndpoint": {
+                "videoId": "TJGRojyelNY"
+               }
+              }
+             },
+             "queueInsertPosition": "INSERT_AFTER_CURRENT_VIDEO",
+             "commands": [
+              {
+               "clickTrackingParams": "CJ8HEL7uBRgBIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+               "addToToastAction": {
+                "item": {
+                 "notificationTextRenderer": {
+                  "successResponseText": {
+                   "runs": [
+                    {
+                     "text": "Song will play next"
+                    }
+                   ]
+                  },
+                  "trackingParams": "CKAHEMrHAyITCMSH4YeuuZgDFQ_QGwAdczcbJA=="
+                 }
+                }
+               }
+              }
+             ]
+            }
+           },
+           "trackingParams": "CJ8HEL7uBRgBIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuServiceItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Add to queue"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "ADD_TO_REMOTE_QUEUE"
+           },
+           "serviceEndpoint": {
+            "clickTrackingParams": "CJ0HEPvvBRgCIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "queueAddEndpoint": {
+             "queueTarget": {
+              "videoId": "TJGRojyelNY",
+              "onEmptyQueue": {
+               "clickTrackingParams": "CJ0HEPvvBRgCIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+               "watchEndpoint": {
+                "videoId": "TJGRojyelNY"
+               }
+              }
+             },
+             "queueInsertPosition": "INSERT_AT_END",
+             "commands": [
+              {
+               "clickTrackingParams": "CJ0HEPvvBRgCIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+               "addToToastAction": {
+                "item": {
+                 "notificationTextRenderer": {
+                  "successResponseText": {
+                   "runs": [
+                    {
+                     "text": "Song added to queue"
+                    }
+                   ]
+                  },
+                  "trackingParams": "CJ4HEMrHAyITCMSH4YeuuZgDFQ_QGwAdczcbJA=="
+                 }
+                }
+               }
+              }
+             ]
+            }
+           },
+           "trackingParams": "CJ0HEPvvBRgCIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "toggleMenuServiceItemRenderer": {
+           "defaultText": {
+            "runs": [
+             {
+              "text": "Add to liked songs"
+             }
+            ]
+           },
+           "defaultIcon": {
+            "iconType": "FAVORITE"
+           },
+           "defaultServiceEndpoint": {
+            "clickTrackingParams": "CJsHEIyfBhgDIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "modalEndpoint": {
+             "modal": {
+              "modalWithTitleAndButtonRenderer": {
+               "title": {
+                "runs": [
+                 {
+                  "text": "Like this song"
+                 }
+                ]
+               },
+               "content": {
+                "runs": [
+                 {
+                  "text": "Improve recommendations and save music after signing in"
+                 }
+                ]
+               },
+               "button": {
+                "buttonRenderer": {
+                 "style": "STYLE_BLUE_TEXT",
+                 "isDisabled": false,
+                 "text": {
+                  "runs": [
+                   {
+                    "text": "Sign in"
+                   }
+                  ]
+                 },
+                 "navigationEndpoint": {
+                  "clickTrackingParams": "CJwHEPBbIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+                  "signInEndpoint": {
+                   "hack": true
+                  }
+                 },
+                 "trackingParams": "CJwHEPBbIhMIxIfhh665mAMVD9AbAB1zNxsk"
+                }
+               }
+              }
+             }
+            }
+           },
+           "toggledText": {
+            "runs": [
+             {
+              "text": "Remove from liked songs"
+             }
+            ]
+           },
+           "toggledIcon": {
+            "iconType": "UNFAVORITE"
+           },
+           "trackingParams": "CJsHEIyfBhgDIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuServiceItemDownloadRenderer": {
+           "serviceEndpoint": {
+            "clickTrackingParams": "CJoHENGqBRgEIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "offlineVideoEndpoint": {
+             "videoId": "TJGRojyelNY",
+             "onAddCommand": {
+              "clickTrackingParams": "CJoHENGqBRgEIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+              "getDownloadActionCommand": {
+               "videoId": "TJGRojyelNY",
+               "params": "CAI%3D"
+              }
+             }
+            }
+           },
+           "trackingParams": "CJoHENGqBRgEIhMIxIfhh665mAMVD9AbAB1zNxsk",
+           "badgeIcon": {
+            "iconType": "PREMIUM_STANDALONE_CAIRO"
+           }
+          }
+         },
+         {
+          "menuNavigationItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Save to playlist"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "ADD_TO_PLAYLIST"
+           },
+           "navigationEndpoint": {
+            "clickTrackingParams": "CJgHEMOUBhgFIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "modalEndpoint": {
+             "modal": {
+              "modalWithTitleAndButtonRenderer": {
+               "title": {
+                "runs": [
+                 {
+                  "text": "Save this for later"
+                 }
+                ]
+               },
+               "content": {
+                "runs": [
+                 {
+                  "text": "Make playlists and share them after signing in"
+                 }
+                ]
+               },
+               "button": {
+                "buttonRenderer": {
+                 "style": "STYLE_BLUE_TEXT",
+                 "isDisabled": false,
+                 "text": {
+                  "runs": [
+                   {
+                    "text": "Sign in"
+                   }
+                  ]
+                 },
+                 "navigationEndpoint": {
+                  "clickTrackingParams": "CJkHEPBbIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+                  "signInEndpoint": {
+                   "hack": true
+                  }
+                 },
+                 "trackingParams": "CJkHEPBbIhMIxIfhh665mAMVD9AbAB1zNxsk"
+                }
+               }
+              }
+             }
+            }
+           },
+           "trackingParams": "CJgHEMOUBhgFIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuServiceItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Remove from playlist"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "REMOVE_FROM_PLAYLIST"
+           },
+           "serviceEndpoint": {
+            "clickTrackingParams": "CJIHEMggGAAiEwjEh-GHrrmYAxUP0BsAHXM3GyTKAQSey_At",
+            "playlistEditEndpoint": {
+             "playlistId": "RDAMVMJb6gcoR266U",
+             "actions": [
+              {
+               "setVideoId": "8C5FAE6B164813C8",
+               "action": "ACTION_REMOVE_VIDEO",
+               "removedVideoId": "TJGRojyelNY"
+              }
+             ]
+            }
+           },
+           "trackingParams": "CJIHEMggGAAiEwjEh-GHrrmYAxUP0BsAHXM3GyQ="
+          }
+         },
+         {
+          "menuServiceItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Remove from queue"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "REMOVE"
+           },
+           "serviceEndpoint": {
+            "clickTrackingParams": "CJYHEOP7BRgHIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "removeFromQueueEndpoint": {
+             "videoId": "TJGRojyelNY",
+             "commands": [
+              {
+               "clickTrackingParams": "CJYHEOP7BRgHIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+               "addToToastAction": {
+                "item": {
+                 "notificationTextRenderer": {
+                  "successResponseText": {
+                   "runs": [
+                    {
+                     "text": "Item removed from queue"
+                    }
+                   ]
+                  },
+                  "trackingParams": "CJcHEMrHAyITCMSH4YeuuZgDFQ_QGwAdczcbJA=="
+                 }
+                }
+               }
+              }
+             ]
+            }
+           },
+           "trackingParams": "CJYHEOP7BRgHIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuNavigationItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Share"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "SHARE"
+           },
+           "navigationEndpoint": {
+            "clickTrackingParams": "CJUHEJH7BRgIIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "shareEntityEndpoint": {
+             "serializedShareEntity": "CgtUSkdSb2p5ZWxOWQ%3D%3D",
+             "sharePanelType": "SHARE_PANEL_TYPE_UNIFIED_SHARE_PANEL",
+             "clientParamIdentifier": "ytm-share-15117417190946431916"
+            }
+           },
+           "trackingParams": "CJUHEJH7BRgIIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuServiceItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Report"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "FLAG"
+           },
+           "serviceEndpoint": {
+            "clickTrackingParams": "CJMHEI32CRgJIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "modalEndpoint": {
+             "modal": {
+              "modalWithTitleAndButtonRenderer": {
+               "title": {
+                "runs": [
+                 {
+                  "text": "Need to report the video?"
+                 }
+                ]
+               },
+               "content": {
+                "runs": [
+                 {
+                  "text": "Sign in to report inappropriate content."
+                 }
+                ]
+               },
+               "button": {
+                "buttonRenderer": {
+                 "style": "STYLE_BLUE_TEXT",
+                 "isDisabled": false,
+                 "text": {
+                  "runs": [
+                   {
+                    "text": "Sign in"
+                   }
+                  ]
+                 },
+                 "navigationEndpoint": {
+                  "clickTrackingParams": "CJQHEPBbIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+                  "signInEndpoint": {
+                   "hack": true
+                  }
+                 },
+                 "trackingParams": "CJQHEPBbIhMIxIfhh665mAMVD9AbAB1zNxsk"
+                }
+               }
+              }
+             }
+            }
+           },
+           "trackingParams": "CJMHEI32CRgJIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         }
+        ],
+        "trackingParams": "CJIHEMggGAAiEwjEh-GHrrmYAxUP0BsAHXM3GyQ=",
+        "accessibility": {
+         "accessibilityData": {
+          "label": "Action menu"
+         }
+        }
+       }
+      },
+      "playlistSetVideoId": "8C5FAE6B164813C8",
+      "canReorder": true,
+      "queueNavigationEndpoint": {
+       "clickTrackingParams": "CJIHEMggGAAiEwjEh-GHrrmYAxUP0BsAHXM3GyTKAQSey_At",
+       "queueAddEndpoint": {
+        "queueTarget": {
+         "videoId": "TJGRojyelNY"
+        },
+        "queueInsertPosition": "INSERT_AT_END",
+        "params": "Q0FJJTNE"
+       }
+      }
+     }
+    },
+    {
+     "playlistPanelVideoRenderer": {
+      "title": {
+       "runs": [
+        {
+         "text": "Ghosts 'n' Stuff (feat. Rob Swire)"
+        }
+       ]
+      },
+      "longBylineText": {
+       "runs": [
+        {
+         "text": "deadmau5",
+         "navigationEndpoint": {
+          "clickTrackingParams": "CP8GEMggGAEiEwjEh-GHrrmYAxUP0BsAHXM3GyTKAQSey_At",
+          "browseEndpoint": {
+           "browseId": "UCL44WZGVf-BU5N0ymCXrpBg",
+           "browseEndpointContextSupportedConfigs": {
+            "browseEndpointContextMusicConfig": {
+             "pageType": "MUSIC_PAGE_TYPE_ARTIST"
+            }
+           }
+          }
+         }
+        },
+        {
+         "text": " • "
+        },
+        {
+         "text": "For Lack Of A Better Name",
+         "navigationEndpoint": {
+          "clickTrackingParams": "CP8GEMggGAEiEwjEh-GHrrmYAxUP0BsAHXM3GyTKAQSey_At",
+          "browseEndpoint": {
+           "browseId": "MPREb_KyvGZtHKLPR",
+           "browseEndpointContextSupportedConfigs": {
+            "browseEndpointContextMusicConfig": {
+             "pageType": "MUSIC_PAGE_TYPE_ALBUM"
+            }
+           }
+          }
+         }
+        },
+        {
+         "text": " • "
+        },
+        {
+         "text": "2009"
+        }
+       ]
+      },
+      "thumbnail": {
+       "thumbnails": [
+        {
+         "url": "https://yt3.googleusercontent.com/yuts2WVdij7w_70rbCFXWy4H4WwrhA9ii2nOU4XscbdBRjUwB5NAPURoYO6Nq7aEqivNTu01kJKhldN2=w60-h60-l90-rj",
+         "width": 60,
+         "height": 60
+        },
+        {
+         "url": "https://yt3.googleusercontent.com/yuts2WVdij7w_70rbCFXWy4H4WwrhA9ii2nOU4XscbdBRjUwB5NAPURoYO6Nq7aEqivNTu01kJKhldN2=w120-h120-l90-rj",
+         "width": 120,
+         "height": 120
+        },
+        {
+         "url": "https://yt3.googleusercontent.com/yuts2WVdij7w_70rbCFXWy4H4WwrhA9ii2nOU4XscbdBRjUwB5NAPURoYO6Nq7aEqivNTu01kJKhldN2=w180-h180-l90-rj",
+         "width": 180,
+         "height": 180
+        },
+        {
+         "url": "https://yt3.googleusercontent.com/yuts2WVdij7w_70rbCFXWy4H4WwrhA9ii2nOU4XscbdBRjUwB5NAPURoYO6Nq7aEqivNTu01kJKhldN2=w226-h226-l90-rj",
+         "width": 226,
+         "height": 226
+        },
+        {
+         "url": "https://yt3.googleusercontent.com/yuts2WVdij7w_70rbCFXWy4H4WwrhA9ii2nOU4XscbdBRjUwB5NAPURoYO6Nq7aEqivNTu01kJKhldN2=w302-h302-l90-rj",
+         "width": 302,
+         "height": 302
+        },
+        {
+         "url": "https://yt3.googleusercontent.com/yuts2WVdij7w_70rbCFXWy4H4WwrhA9ii2nOU4XscbdBRjUwB5NAPURoYO6Nq7aEqivNTu01kJKhldN2=w544-h544-l90-rj",
+         "width": 544,
+         "height": 544
+        }
+       ]
+      },
+      "lengthText": {
+       "runs": [
+        {
+         "text": "5:29"
+        }
+       ],
+       "accessibility": {
+        "accessibilityData": {
+         "label": "5 minutes, 29 seconds"
+        }
+       }
+      },
+      "selected": false,
+      "navigationEndpoint": {
+       "clickTrackingParams": "CP8GEMggGAEiEwjEh-GHrrmYAxUP0BsAHXM3GyQyA0JGYUiY88LYmeKF-H-aAQUIDBD4HcoBBJ7L8C0=",
+       "watchEndpoint": {
+        "videoId": "f_AXEZsQuZg",
+        "playlistId": "RDAMVMJb6gcoR266U",
+        "index": 51,
+        "params": "OAHyAQIIAQ%3D%3D",
+        "playerParams": "8AUBygYQMTM4MDMwREY0ODYxMzVBOdIHCQlOARCCnT_ysLAIAg%3D%3D",
+        "playlistSetVideoId": "138030DF486135A9",
+        "loggingContext": {
+         "vssLoggingContext": {
+          "serializedContextData": "GhFSREFNVk1KYjZnY29SMjY2VQ%3D%3D"
+         }
+        },
+        "watchEndpointMusicSupportedConfigs": {
+         "watchEndpointMusicConfig": {
+          "hasPersistentPlaylistPanel": true,
+          "musicVideoType": "MUSIC_VIDEO_TYPE_ATV"
+         }
+        }
+       }
+      },
+      "videoId": "f_AXEZsQuZg",
+      "shortBylineText": {
+       "runs": [
+        {
+         "text": "deadmau5"
+        }
+       ]
+      },
+      "trackingParams": "CP8GEMggGAEiEwjEh-GHrrmYAxUP0BsAHXM3GyQ=",
+      "menu": {
+       "menuRenderer": {
+        "items": [
+         {
+          "menuNavigationItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Start mix"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "MIX"
+           },
+           "navigationEndpoint": {
+            "clickTrackingParams": "CJEHEJvzBRgAIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "watchEndpoint": {
+             "videoId": "f_AXEZsQuZg",
+             "playlistId": "RDAMVMf_AXEZsQuZg",
+             "params": "wAEB",
+             "loggingContext": {
+              "vssLoggingContext": {
+               "serializedContextData": "GhFSREFNVk1mX0FYRVpzUXVaZw%3D%3D"
+              }
+             },
+             "watchEndpointMusicSupportedConfigs": {
+              "watchEndpointMusicConfig": {
+               "musicVideoType": "MUSIC_VIDEO_TYPE_ATV"
+              }
+             }
+            }
+           },
+           "trackingParams": "CJEHEJvzBRgAIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuServiceItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Play next"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "QUEUE_PLAY_NEXT"
+           },
+           "serviceEndpoint": {
+            "clickTrackingParams": "CI8HEL7uBRgBIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "queueAddEndpoint": {
+             "queueTarget": {
+              "videoId": "f_AXEZsQuZg",
+              "onEmptyQueue": {
+               "clickTrackingParams": "CI8HEL7uBRgBIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+               "watchEndpoint": {
+                "videoId": "f_AXEZsQuZg"
+               }
+              }
+             },
+             "queueInsertPosition": "INSERT_AFTER_CURRENT_VIDEO",
+             "commands": [
+              {
+               "clickTrackingParams": "CI8HEL7uBRgBIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+               "addToToastAction": {
+                "item": {
+                 "notificationTextRenderer": {
+                  "successResponseText": {
+                   "runs": [
+                    {
+                     "text": "Song will play next"
+                    }
+                   ]
+                  },
+                  "trackingParams": "CJAHEMrHAyITCMSH4YeuuZgDFQ_QGwAdczcbJA=="
+                 }
+                }
+               }
+              }
+             ]
+            }
+           },
+           "trackingParams": "CI8HEL7uBRgBIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuServiceItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Add to queue"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "ADD_TO_REMOTE_QUEUE"
+           },
+           "serviceEndpoint": {
+            "clickTrackingParams": "CI0HEPvvBRgCIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "queueAddEndpoint": {
+             "queueTarget": {
+              "videoId": "f_AXEZsQuZg",
+              "onEmptyQueue": {
+               "clickTrackingParams": "CI0HEPvvBRgCIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+               "watchEndpoint": {
+                "videoId": "f_AXEZsQuZg"
+               }
+              }
+             },
+             "queueInsertPosition": "INSERT_AT_END",
+             "commands": [
+              {
+               "clickTrackingParams": "CI0HEPvvBRgCIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+               "addToToastAction": {
+                "item": {
+                 "notificationTextRenderer": {
+                  "successResponseText": {
+                   "runs": [
+                    {
+                     "text": "Song added to queue"
+                    }
+                   ]
+                  },
+                  "trackingParams": "CI4HEMrHAyITCMSH4YeuuZgDFQ_QGwAdczcbJA=="
+                 }
+                }
+               }
+              }
+             ]
+            }
+           },
+           "trackingParams": "CI0HEPvvBRgCIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "toggleMenuServiceItemRenderer": {
+           "defaultText": {
+            "runs": [
+             {
+              "text": "Add to liked songs"
+             }
+            ]
+           },
+           "defaultIcon": {
+            "iconType": "FAVORITE"
+           },
+           "defaultServiceEndpoint": {
+            "clickTrackingParams": "CIsHEIyfBhgDIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "modalEndpoint": {
+             "modal": {
+              "modalWithTitleAndButtonRenderer": {
+               "title": {
+                "runs": [
+                 {
+                  "text": "Like this song"
+                 }
+                ]
+               },
+               "content": {
+                "runs": [
+                 {
+                  "text": "Improve recommendations and save music after signing in"
+                 }
+                ]
+               },
+               "button": {
+                "buttonRenderer": {
+                 "style": "STYLE_BLUE_TEXT",
+                 "isDisabled": false,
+                 "text": {
+                  "runs": [
+                   {
+                    "text": "Sign in"
+                   }
+                  ]
+                 },
+                 "navigationEndpoint": {
+                  "clickTrackingParams": "CIwHEPBbIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+                  "signInEndpoint": {
+                   "hack": true
+                  }
+                 },
+                 "trackingParams": "CIwHEPBbIhMIxIfhh665mAMVD9AbAB1zNxsk"
+                }
+               }
+              }
+             }
+            }
+           },
+           "toggledText": {
+            "runs": [
+             {
+              "text": "Remove from liked songs"
+             }
+            ]
+           },
+           "toggledIcon": {
+            "iconType": "UNFAVORITE"
+           },
+           "trackingParams": "CIsHEIyfBhgDIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuServiceItemDownloadRenderer": {
+           "serviceEndpoint": {
+            "clickTrackingParams": "CIoHENGqBRgEIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "offlineVideoEndpoint": {
+             "videoId": "f_AXEZsQuZg",
+             "onAddCommand": {
+              "clickTrackingParams": "CIoHENGqBRgEIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+              "getDownloadActionCommand": {
+               "videoId": "f_AXEZsQuZg",
+               "params": "CAI%3D"
+              }
+             }
+            }
+           },
+           "trackingParams": "CIoHENGqBRgEIhMIxIfhh665mAMVD9AbAB1zNxsk",
+           "badgeIcon": {
+            "iconType": "PREMIUM_STANDALONE_CAIRO"
+           }
+          }
+         },
+         {
+          "menuNavigationItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Save to playlist"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "ADD_TO_PLAYLIST"
+           },
+           "navigationEndpoint": {
+            "clickTrackingParams": "CIgHEMOUBhgFIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "modalEndpoint": {
+             "modal": {
+              "modalWithTitleAndButtonRenderer": {
+               "title": {
+                "runs": [
+                 {
+                  "text": "Save this for later"
+                 }
+                ]
+               },
+               "content": {
+                "runs": [
+                 {
+                  "text": "Make playlists and share them after signing in"
+                 }
+                ]
+               },
+               "button": {
+                "buttonRenderer": {
+                 "style": "STYLE_BLUE_TEXT",
+                 "isDisabled": false,
+                 "text": {
+                  "runs": [
+                   {
+                    "text": "Sign in"
+                   }
+                  ]
+                 },
+                 "navigationEndpoint": {
+                  "clickTrackingParams": "CIkHEPBbIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+                  "signInEndpoint": {
+                   "hack": true
+                  }
+                 },
+                 "trackingParams": "CIkHEPBbIhMIxIfhh665mAMVD9AbAB1zNxsk"
+                }
+               }
+              }
+             }
+            }
+           },
+           "trackingParams": "CIgHEMOUBhgFIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuServiceItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Remove from playlist"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "REMOVE_FROM_PLAYLIST"
+           },
+           "serviceEndpoint": {
+            "clickTrackingParams": "CP8GEMggGAEiEwjEh-GHrrmYAxUP0BsAHXM3GyTKAQSey_At",
+            "playlistEditEndpoint": {
+             "playlistId": "RDAMVMJb6gcoR266U",
+             "actions": [
+              {
+               "setVideoId": "138030DF486135A9",
+               "action": "ACTION_REMOVE_VIDEO",
+               "removedVideoId": "f_AXEZsQuZg"
+              }
+             ]
+            }
+           },
+           "trackingParams": "CP8GEMggGAEiEwjEh-GHrrmYAxUP0BsAHXM3GyQ="
+          }
+         },
+         {
+          "menuServiceItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Remove from queue"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "REMOVE"
+           },
+           "serviceEndpoint": {
+            "clickTrackingParams": "CIYHEOP7BRgHIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "removeFromQueueEndpoint": {
+             "videoId": "f_AXEZsQuZg",
+             "commands": [
+              {
+               "clickTrackingParams": "CIYHEOP7BRgHIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+               "addToToastAction": {
+                "item": {
+                 "notificationTextRenderer": {
+                  "successResponseText": {
+                   "runs": [
+                    {
+                     "text": "Item removed from queue"
+                    }
+                   ]
+                  },
+                  "trackingParams": "CIcHEMrHAyITCMSH4YeuuZgDFQ_QGwAdczcbJA=="
+                 }
+                }
+               }
+              }
+             ]
+            }
+           },
+           "trackingParams": "CIYHEOP7BRgHIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuNavigationItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Go to album"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "ALBUM"
+           },
+           "navigationEndpoint": {
+            "clickTrackingParams": "CIUHEI_7BRgIIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "browseEndpoint": {
+             "browseId": "MPREb_KyvGZtHKLPR",
+             "browseEndpointContextSupportedConfigs": {
+              "browseEndpointContextMusicConfig": {
+               "pageType": "MUSIC_PAGE_TYPE_ALBUM"
+              }
+             }
+            }
+           },
+           "trackingParams": "CIUHEI_7BRgIIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuNavigationItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Go to artist"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "ARTIST"
+           },
+           "navigationEndpoint": {
+            "clickTrackingParams": "CIQHEJD7BRgJIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "browseEndpoint": {
+             "browseId": "UCL44WZGVf-BU5N0ymCXrpBg",
+             "browseEndpointContextSupportedConfigs": {
+              "browseEndpointContextMusicConfig": {
+               "pageType": "MUSIC_PAGE_TYPE_ARTIST"
+              }
+             }
+            }
+           },
+           "trackingParams": "CIQHEJD7BRgJIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuNavigationItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "View song credits"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "PEOPLE_GROUP"
+           },
+           "navigationEndpoint": {
+            "clickTrackingParams": "CIMHEK-jChgKIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "browseEndpoint": {
+             "browseId": "MPTCf_AXEZsQuZg",
+             "browseEndpointContextSupportedConfigs": {
+              "browseEndpointContextMusicConfig": {
+               "pageType": "MUSIC_PAGE_TYPE_TRACK_CREDITS"
+              }
+             }
+            }
+           },
+           "trackingParams": "CIMHEK-jChgKIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuNavigationItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Share"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "SHARE"
+           },
+           "navigationEndpoint": {
+            "clickTrackingParams": "CIIHEJH7BRgLIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "shareEntityEndpoint": {
+             "serializedShareEntity": "CgtmX0FYRVpzUXVaZw%3D%3D",
+             "sharePanelType": "SHARE_PANEL_TYPE_UNIFIED_SHARE_PANEL",
+             "clientParamIdentifier": "ytm-share-15117417190946433523"
+            }
+           },
+           "trackingParams": "CIIHEJH7BRgLIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuServiceItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Report"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "FLAG"
+           },
+           "serviceEndpoint": {
+            "clickTrackingParams": "CIAHEI32CRgMIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "modalEndpoint": {
+             "modal": {
+              "modalWithTitleAndButtonRenderer": {
+               "title": {
+                "runs": [
+                 {
+                  "text": "Need to report the video?"
+                 }
+                ]
+               },
+               "content": {
+                "runs": [
+                 {
+                  "text": "Sign in to report inappropriate content."
+                 }
+                ]
+               },
+               "button": {
+                "buttonRenderer": {
+                 "style": "STYLE_BLUE_TEXT",
+                 "isDisabled": false,
+                 "text": {
+                  "runs": [
+                   {
+                    "text": "Sign in"
+                   }
+                  ]
+                 },
+                 "navigationEndpoint": {
+                  "clickTrackingParams": "CIEHEPBbIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+                  "signInEndpoint": {
+                   "hack": true
+                  }
+                 },
+                 "trackingParams": "CIEHEPBbIhMIxIfhh665mAMVD9AbAB1zNxsk"
+                }
+               }
+              }
+             }
+            }
+           },
+           "trackingParams": "CIAHEI32CRgMIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         }
+        ],
+        "trackingParams": "CP8GEMggGAEiEwjEh-GHrrmYAxUP0BsAHXM3GyQ=",
+        "accessibility": {
+         "accessibilityData": {
+          "label": "Action menu"
+         }
+        }
+       }
+      },
+      "playlistSetVideoId": "138030DF486135A9",
+      "canReorder": true,
+      "queueNavigationEndpoint": {
+       "clickTrackingParams": "CP8GEMggGAEiEwjEh-GHrrmYAxUP0BsAHXM3GyTKAQSey_At",
+       "queueAddEndpoint": {
+        "queueTarget": {
+         "videoId": "f_AXEZsQuZg"
+        },
+        "queueInsertPosition": "INSERT_AT_END",
+        "params": "Q0FJJTNE"
+       }
+      }
+     }
+    },
+    {
+     "playlistPanelVideoRenderer": {
+      "title": {
+       "runs": [
+        {
+         "text": "Rhinestone Eyes"
+        }
+       ]
+      },
+      "longBylineText": {
+       "runs": [
+        {
+         "text": "Gorillaz",
+         "navigationEndpoint": {
+          "clickTrackingParams": "COwGEMggGAIiEwjEh-GHrrmYAxUP0BsAHXM3GyTKAQSey_At",
+          "browseEndpoint": {
+           "browseId": "UCNIV5B_aJnLrKDSnW_MOmcQ",
+           "browseEndpointContextSupportedConfigs": {
+            "browseEndpointContextMusicConfig": {
+             "pageType": "MUSIC_PAGE_TYPE_ARTIST"
+            }
+           }
+          }
+         }
+        },
+        {
+         "text": " • "
+        },
+        {
+         "text": "Plastic Beach (Deluxe)",
+         "navigationEndpoint": {
+          "clickTrackingParams": "COwGEMggGAIiEwjEh-GHrrmYAxUP0BsAHXM3GyTKAQSey_At",
+          "browseEndpoint": {
+           "browseId": "MPREb_ifEE5tT5dRg",
+           "browseEndpointContextSupportedConfigs": {
+            "browseEndpointContextMusicConfig": {
+             "pageType": "MUSIC_PAGE_TYPE_ALBUM"
+            }
+           }
+          }
+         }
+        },
+        {
+         "text": " • "
+        },
+        {
+         "text": "2010"
+        }
+       ]
+      },
+      "thumbnail": {
+       "thumbnails": [
+        {
+         "url": "https://yt3.googleusercontent.com/lMQKX5K3XhffN2cUOvXXxzFIjDo5O6wGO-sMZjsdvLQZSTl0_TMMUfJM-S1ktyZyLtBeEEHsezq91nI=w60-h60-l90-rj",
+         "width": 60,
+         "height": 60
+        },
+        {
+         "url": "https://yt3.googleusercontent.com/lMQKX5K3XhffN2cUOvXXxzFIjDo5O6wGO-sMZjsdvLQZSTl0_TMMUfJM-S1ktyZyLtBeEEHsezq91nI=w120-h120-l90-rj",
+         "width": 120,
+         "height": 120
+        },
+        {
+         "url": "https://yt3.googleusercontent.com/lMQKX5K3XhffN2cUOvXXxzFIjDo5O6wGO-sMZjsdvLQZSTl0_TMMUfJM-S1ktyZyLtBeEEHsezq91nI=w180-h180-l90-rj",
+         "width": 180,
+         "height": 180
+        },
+        {
+         "url": "https://yt3.googleusercontent.com/lMQKX5K3XhffN2cUOvXXxzFIjDo5O6wGO-sMZjsdvLQZSTl0_TMMUfJM-S1ktyZyLtBeEEHsezq91nI=w226-h226-l90-rj",
+         "width": 226,
+         "height": 226
+        },
+        {
+         "url": "https://yt3.googleusercontent.com/lMQKX5K3XhffN2cUOvXXxzFIjDo5O6wGO-sMZjsdvLQZSTl0_TMMUfJM-S1ktyZyLtBeEEHsezq91nI=w302-h302-l90-rj",
+         "width": 302,
+         "height": 302
+        },
+        {
+         "url": "https://yt3.googleusercontent.com/lMQKX5K3XhffN2cUOvXXxzFIjDo5O6wGO-sMZjsdvLQZSTl0_TMMUfJM-S1ktyZyLtBeEEHsezq91nI=w544-h544-l90-rj",
+         "width": 544,
+         "height": 544
+        }
+       ]
+      },
+      "lengthText": {
+       "runs": [
+        {
+         "text": "3:21"
+        }
+       ],
+       "accessibility": {
+        "accessibilityData": {
+         "label": "3 minutes, 21 seconds"
+        }
+       }
+      },
+      "selected": false,
+      "navigationEndpoint": {
+       "clickTrackingParams": "COwGEMggGAIiEwjEh-GHrrmYAxUP0BsAHXM3GyQyA0JGYUj-6rfSmr_zibsBmgEFCAwQ-B3KAQSey_At",
+       "watchEndpoint": {
+        "videoId": "uxPN-apN9X4",
+        "playlistId": "RDAMVMJb6gcoR266U",
+        "index": 52,
+        "params": "OAHyAQIIAQ%3D%3D",
+        "playerParams": "8AUBygYQMzBENTBCMkUxRjc4Q0MxQbAIAg%3D%3D",
+        "playlistSetVideoId": "30D50B2E1F78CC1A",
+        "loggingContext": {
+         "vssLoggingContext": {
+          "serializedContextData": "GhFSREFNVk1KYjZnY29SMjY2VQ%3D%3D"
+         }
+        },
+        "watchEndpointMusicSupportedConfigs": {
+         "watchEndpointMusicConfig": {
+          "hasPersistentPlaylistPanel": true,
+          "musicVideoType": "MUSIC_VIDEO_TYPE_ATV"
+         }
+        }
+       }
+      },
+      "videoId": "uxPN-apN9X4",
+      "shortBylineText": {
+       "runs": [
+        {
+         "text": "Gorillaz"
+        }
+       ]
+      },
+      "trackingParams": "COwGEMggGAIiEwjEh-GHrrmYAxUP0BsAHXM3GyQ=",
+      "menu": {
+       "menuRenderer": {
+        "items": [
+         {
+          "menuNavigationItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Start mix"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "MIX"
+           },
+           "navigationEndpoint": {
+            "clickTrackingParams": "CP4GEJvzBRgAIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "watchEndpoint": {
+             "videoId": "uxPN-apN9X4",
+             "playlistId": "RDAMVMuxPN-apN9X4",
+             "params": "wAEB",
+             "loggingContext": {
+              "vssLoggingContext": {
+               "serializedContextData": "GhFSREFNVk11eFBOLWFwTjlYNA%3D%3D"
+              }
+             },
+             "watchEndpointMusicSupportedConfigs": {
+              "watchEndpointMusicConfig": {
+               "musicVideoType": "MUSIC_VIDEO_TYPE_ATV"
+              }
+             }
+            }
+           },
+           "trackingParams": "CP4GEJvzBRgAIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuServiceItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Play next"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "QUEUE_PLAY_NEXT"
+           },
+           "serviceEndpoint": {
+            "clickTrackingParams": "CPwGEL7uBRgBIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "queueAddEndpoint": {
+             "queueTarget": {
+              "videoId": "uxPN-apN9X4",
+              "onEmptyQueue": {
+               "clickTrackingParams": "CPwGEL7uBRgBIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+               "watchEndpoint": {
+                "videoId": "uxPN-apN9X4"
+               }
+              }
+             },
+             "queueInsertPosition": "INSERT_AFTER_CURRENT_VIDEO",
+             "commands": [
+              {
+               "clickTrackingParams": "CPwGEL7uBRgBIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+               "addToToastAction": {
+                "item": {
+                 "notificationTextRenderer": {
+                  "successResponseText": {
+                   "runs": [
+                    {
+                     "text": "Song will play next"
+                    }
+                   ]
+                  },
+                  "trackingParams": "CP0GEMrHAyITCMSH4YeuuZgDFQ_QGwAdczcbJA=="
+                 }
+                }
+               }
+              }
+             ]
+            }
+           },
+           "trackingParams": "CPwGEL7uBRgBIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuServiceItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Add to queue"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "ADD_TO_REMOTE_QUEUE"
+           },
+           "serviceEndpoint": {
+            "clickTrackingParams": "CPoGEPvvBRgCIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "queueAddEndpoint": {
+             "queueTarget": {
+              "videoId": "uxPN-apN9X4",
+              "onEmptyQueue": {
+               "clickTrackingParams": "CPoGEPvvBRgCIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+               "watchEndpoint": {
+                "videoId": "uxPN-apN9X4"
+               }
+              }
+             },
+             "queueInsertPosition": "INSERT_AT_END",
+             "commands": [
+              {
+               "clickTrackingParams": "CPoGEPvvBRgCIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+               "addToToastAction": {
+                "item": {
+                 "notificationTextRenderer": {
+                  "successResponseText": {
+                   "runs": [
+                    {
+                     "text": "Song added to queue"
+                    }
+                   ]
+                  },
+                  "trackingParams": "CPsGEMrHAyITCMSH4YeuuZgDFQ_QGwAdczcbJA=="
+                 }
+                }
+               }
+              }
+             ]
+            }
+           },
+           "trackingParams": "CPoGEPvvBRgCIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "toggleMenuServiceItemRenderer": {
+           "defaultText": {
+            "runs": [
+             {
+              "text": "Add to liked songs"
+             }
+            ]
+           },
+           "defaultIcon": {
+            "iconType": "FAVORITE"
+           },
+           "defaultServiceEndpoint": {
+            "clickTrackingParams": "CPgGEIyfBhgDIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "modalEndpoint": {
+             "modal": {
+              "modalWithTitleAndButtonRenderer": {
+               "title": {
+                "runs": [
+                 {
+                  "text": "Like this song"
+                 }
+                ]
+               },
+               "content": {
+                "runs": [
+                 {
+                  "text": "Improve recommendations and save music after signing in"
+                 }
+                ]
+               },
+               "button": {
+                "buttonRenderer": {
+                 "style": "STYLE_BLUE_TEXT",
+                 "isDisabled": false,
+                 "text": {
+                  "runs": [
+                   {
+                    "text": "Sign in"
+                   }
+                  ]
+                 },
+                 "navigationEndpoint": {
+                  "clickTrackingParams": "CPkGEPBbIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+                  "signInEndpoint": {
+                   "hack": true
+                  }
+                 },
+                 "trackingParams": "CPkGEPBbIhMIxIfhh665mAMVD9AbAB1zNxsk"
+                }
+               }
+              }
+             }
+            }
+           },
+           "toggledText": {
+            "runs": [
+             {
+              "text": "Remove from liked songs"
+             }
+            ]
+           },
+           "toggledIcon": {
+            "iconType": "UNFAVORITE"
+           },
+           "trackingParams": "CPgGEIyfBhgDIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuServiceItemDownloadRenderer": {
+           "serviceEndpoint": {
+            "clickTrackingParams": "CPcGENGqBRgEIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "offlineVideoEndpoint": {
+             "videoId": "uxPN-apN9X4",
+             "onAddCommand": {
+              "clickTrackingParams": "CPcGENGqBRgEIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+              "getDownloadActionCommand": {
+               "videoId": "uxPN-apN9X4",
+               "params": "CAI%3D"
+              }
+             }
+            }
+           },
+           "trackingParams": "CPcGENGqBRgEIhMIxIfhh665mAMVD9AbAB1zNxsk",
+           "badgeIcon": {
+            "iconType": "PREMIUM_STANDALONE_CAIRO"
+           }
+          }
+         },
+         {
+          "menuNavigationItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Save to playlist"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "ADD_TO_PLAYLIST"
+           },
+           "navigationEndpoint": {
+            "clickTrackingParams": "CPUGEMOUBhgFIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "modalEndpoint": {
+             "modal": {
+              "modalWithTitleAndButtonRenderer": {
+               "title": {
+                "runs": [
+                 {
+                  "text": "Save this for later"
+                 }
+                ]
+               },
+               "content": {
+                "runs": [
+                 {
+                  "text": "Make playlists and share them after signing in"
+                 }
+                ]
+               },
+               "button": {
+                "buttonRenderer": {
+                 "style": "STYLE_BLUE_TEXT",
+                 "isDisabled": false,
+                 "text": {
+                  "runs": [
+                   {
+                    "text": "Sign in"
+                   }
+                  ]
+                 },
+                 "navigationEndpoint": {
+                  "clickTrackingParams": "CPYGEPBbIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+                  "signInEndpoint": {
+                   "hack": true
+                  }
+                 },
+                 "trackingParams": "CPYGEPBbIhMIxIfhh665mAMVD9AbAB1zNxsk"
+                }
+               }
+              }
+             }
+            }
+           },
+           "trackingParams": "CPUGEMOUBhgFIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuServiceItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Remove from playlist"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "REMOVE_FROM_PLAYLIST"
+           },
+           "serviceEndpoint": {
+            "clickTrackingParams": "COwGEMggGAIiEwjEh-GHrrmYAxUP0BsAHXM3GyTKAQSey_At",
+            "playlistEditEndpoint": {
+             "playlistId": "RDAMVMJb6gcoR266U",
+             "actions": [
+              {
+               "setVideoId": "30D50B2E1F78CC1A",
+               "action": "ACTION_REMOVE_VIDEO",
+               "removedVideoId": "uxPN-apN9X4"
+              }
+             ]
+            }
+           },
+           "trackingParams": "COwGEMggGAIiEwjEh-GHrrmYAxUP0BsAHXM3GyQ="
+          }
+         },
+         {
+          "menuServiceItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Remove from queue"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "REMOVE"
+           },
+           "serviceEndpoint": {
+            "clickTrackingParams": "CPMGEOP7BRgHIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "removeFromQueueEndpoint": {
+             "videoId": "uxPN-apN9X4",
+             "commands": [
+              {
+               "clickTrackingParams": "CPMGEOP7BRgHIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+               "addToToastAction": {
+                "item": {
+                 "notificationTextRenderer": {
+                  "successResponseText": {
+                   "runs": [
+                    {
+                     "text": "Item removed from queue"
+                    }
+                   ]
+                  },
+                  "trackingParams": "CPQGEMrHAyITCMSH4YeuuZgDFQ_QGwAdczcbJA=="
+                 }
+                }
+               }
+              }
+             ]
+            }
+           },
+           "trackingParams": "CPMGEOP7BRgHIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuNavigationItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Go to album"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "ALBUM"
+           },
+           "navigationEndpoint": {
+            "clickTrackingParams": "CPIGEI_7BRgIIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "browseEndpoint": {
+             "browseId": "MPREb_ifEE5tT5dRg",
+             "browseEndpointContextSupportedConfigs": {
+              "browseEndpointContextMusicConfig": {
+               "pageType": "MUSIC_PAGE_TYPE_ALBUM"
+              }
+             }
+            }
+           },
+           "trackingParams": "CPIGEI_7BRgIIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuNavigationItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Go to artist"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "ARTIST"
+           },
+           "navigationEndpoint": {
+            "clickTrackingParams": "CPEGEJD7BRgJIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "browseEndpoint": {
+             "browseId": "UCNIV5B_aJnLrKDSnW_MOmcQ",
+             "browseEndpointContextSupportedConfigs": {
+              "browseEndpointContextMusicConfig": {
+               "pageType": "MUSIC_PAGE_TYPE_ARTIST"
+              }
+             }
+            }
+           },
+           "trackingParams": "CPEGEJD7BRgJIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuNavigationItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "View song credits"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "PEOPLE_GROUP"
+           },
+           "navigationEndpoint": {
+            "clickTrackingParams": "CPAGEK-jChgKIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "browseEndpoint": {
+             "browseId": "MPTCuxPN-apN9X4",
+             "browseEndpointContextSupportedConfigs": {
+              "browseEndpointContextMusicConfig": {
+               "pageType": "MUSIC_PAGE_TYPE_TRACK_CREDITS"
+              }
+             }
+            }
+           },
+           "trackingParams": "CPAGEK-jChgKIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuNavigationItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Share"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "SHARE"
+           },
+           "navigationEndpoint": {
+            "clickTrackingParams": "CO8GEJH7BRgLIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "shareEntityEndpoint": {
+             "serializedShareEntity": "Cgt1eFBOLWFwTjlYNA%3D%3D",
+             "sharePanelType": "SHARE_PANEL_TYPE_UNIFIED_SHARE_PANEL",
+             "clientParamIdentifier": "ytm-share-15117417190946431034"
+            }
+           },
+           "trackingParams": "CO8GEJH7BRgLIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         },
+         {
+          "menuServiceItemRenderer": {
+           "text": {
+            "runs": [
+             {
+              "text": "Report"
+             }
+            ]
+           },
+           "icon": {
+            "iconType": "FLAG"
+           },
+           "serviceEndpoint": {
+            "clickTrackingParams": "CO0GEI32CRgMIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+            "modalEndpoint": {
+             "modal": {
+              "modalWithTitleAndButtonRenderer": {
+               "title": {
+                "runs": [
+                 {
+                  "text": "Need to report the video?"
+                 }
+                ]
+               },
+               "content": {
+                "runs": [
+                 {
+                  "text": "Sign in to report inappropriate content."
+                 }
+                ]
+               },
+               "button": {
+                "buttonRenderer": {
+                 "style": "STYLE_BLUE_TEXT",
+                 "isDisabled": false,
+                 "text": {
+                  "runs": [
+                   {
+                    "text": "Sign in"
+                   }
+                  ]
+                 },
+                 "navigationEndpoint": {
+                  "clickTrackingParams": "CO4GEPBbIhMIxIfhh665mAMVD9AbAB1zNxskygEEnsvwLQ==",
+                  "signInEndpoint": {
+                   "hack": true
+                  }
+                 },
+                 "trackingParams": "CO4GEPBbIhMIxIfhh665mAMVD9AbAB1zNxsk"
+                }
+               }
+              }
+             }
+            }
+           },
+           "trackingParams": "CO0GEI32CRgMIhMIxIfhh665mAMVD9AbAB1zNxsk"
+          }
+         }
+        ],
+        "trackingParams": "COwGEMggGAIiEwjEh-GHrrmYAxUP0BsAHXM3GyQ=",
+        "accessibility": {
+         "accessibilityData": {
+          "label": "Action menu"
+         }
+        }
+       }
+      },
+      "playlistSetVideoId": "30D50B2E1F78CC1A",
+      "canReorder": true,
+      "queueNavigationEndpoint": {
+       "clickTrackingParams": "COwGEMggGAIiEwjEh-GHrrmYAxUP0BsAHXM3GyTKAQSey_At",
+       "queueAddEndpoint": {
+        "queueTarget": {
+         "videoId": "uxPN-apN9X4"
+        },
+        "queueInsertPosition": "INSERT_AT_END",
+        "params": "Q0FJJTNE"
+       }
+      }
+     }
+    }
+   ],
+   "playlistId": "RDAMVMJb6gcoR266U",
+   "isInfinite": true,
+   "continuations": [
+    {
+     "nextRadioContinuationData": {
+      "continuation": "CGMSPhILNTNsXzFZME9uQmsiEVJEQU1WTUpiNmdjb1IyNjZVMgR3QUVCOGLQAQH6ARA4QjNCNkRENjNFQTBEMUNDGAo%3D",
+      "clickTrackingParams": "CAEQxyAiEwjEh-GHrrmYAxUP0BsAHXM3GyTKAQSey_At"
+     }
+    }
+   ],
+   "trackingParams": "CAEQxyAiEwjEh-GHrrmYAxUP0BsAHXM3GyQ=",
+   "numItemsToShow": 25,
+   "shuffleToggleButton": {
+    "toggleButtonRenderer": {
+     "defaultIcon": {
+      "iconType": "MUSIC_SHUFFLE"
+     },
+     "defaultServiceEndpoint": {
+      "clickTrackingParams": "CAIQmE0iEwjEh-GHrrmYAxUP0BsAHXM3GyTKAQSey_At",
+      "watchPlaylistEndpoint": {
+       "playlistId": "RDAMVMJb6gcoR266U",
+       "params": "wAEB8gECGAE%3D"
+      }
+     },
+     "toggledIcon": {
+      "iconType": "MUSIC_SHUFFLE"
+     },
+     "toggledServiceEndpoint": {
+      "clickTrackingParams": "CAIQmE0iEwjEh-GHrrmYAxUP0BsAHXM3GyTKAQSey_At",
+      "watchPlaylistEndpoint": {
+       "playlistId": "RDAMVMJb6gcoR266U",
+       "params": "wAEB"
+      }
+     },
+     "trackingParams": "CAIQmE0iEwjEh-GHrrmYAxUP0BsAHXM3GyQ="
+    }
+   }
+  }
+ }
+}

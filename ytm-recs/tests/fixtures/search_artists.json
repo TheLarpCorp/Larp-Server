@@ -1,0 +1,62 @@
+[
+ {
+  "category": "Artists",
+  "resultType": "artist",
+  "artist": "Daft Punk",
+  "shuffleId": "RDAOni3jl65KF37F9JYsJM8DGg",
+  "radioId": "RDEMni3jl65KF37F9JYsJM8DGg",
+  "browseId": "UCRr1xG_2WIDs18a6cIiCxeA",
+  "thumbnails": [
+   {
+    "url": "https://lh3.googleusercontent.com/qLhu6Py_4_xoBsoubKQsXlhOQGqU9YU1ZRAbFusF0LlrPkXbbpu7bEh-k_ZtE4JwLgubvucAQqcK1hRk=w60-h60-p-l90-rj",
+    "width": 60,
+    "height": 60
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/qLhu6Py_4_xoBsoubKQsXlhOQGqU9YU1ZRAbFusF0LlrPkXbbpu7bEh-k_ZtE4JwLgubvucAQqcK1hRk=w120-h120-p-l90-rj",
+    "width": 120,
+    "height": 120
+   }
+  ]
+ },
+ {
+  "category": "Artists",
+  "resultType": "artist",
+  "artist": "The Weeknd",
+  "shuffleId": "RDAOHSpo_Uv9STIRtF73zMywLg",
+  "radioId": "RDEMHSpo_Uv9STIRtF73zMywLg",
+  "browseId": "UClYV6hHlupm_S_ObS1W-DYw",
+  "thumbnails": [
+   {
+    "url": "https://lh3.googleusercontent.com/U-SAmNOu4TynE818gLCfKsuHZ0U5YNEtO9mrjSI9WCCKERs98LzrCal5kajBBTQNwdcisoB2Bn-pHp4=w60-h60-p-l90-rj",
+    "width": 60,
+    "height": 60
+   },
+   {
+    "url": "https://lh3.googleusercontent.com/U-SAmNOu4TynE818gLCfKsuHZ0U5YNEtO9mrjSI9WCCKERs98LzrCal5kajBBTQNwdcisoB2Bn-pHp4=w120-h120-p-l90-rj",
+    "width": 120,
+    "height": 120
+   }
+  ]
+ },
+ {
+  "category": "Artists",
+  "resultType": "artist",
+  "artist": "Kavinsky",
+  "shuffleId": "RDAO_MXLvLXg_EKRAfVMPNrjFw",
+  "radioId": "RDEM_MXLvLXg_EKRAfVMPNrjFw",
+  "browseId": "UC3V5kzHK2r4rbbXlf4OpFmw",
+  "thumbnails": [
+   {
+    "url": "https://yt3.googleusercontent.com/3Yd_Jbi64HiwBXOiL6Zpk_tnTtjREI2Ct77MvoD5vHLjY_v1lproDZlALV09Z8nJq5cRn7h990btV2Gc=w60-h60-p-l90-rj",
+    "width": 60,
+    "height": 60
+   },
+   {
+    "url": "https://yt3.googleusercontent.com/3Yd_Jbi64HiwBXOiL6Zpk_tnTtjREI2Ct77MvoD5vHLjY_v1lproDZlALV09Z8nJq5cRn7h990btV2Gc=w120-h120-p-l90-rj",
+    "width": 120,
+    "height": 120
+   }
+  ]
+ }
+]

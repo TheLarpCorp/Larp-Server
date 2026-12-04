@@ -1,0 +1,11 @@
+# secrets and local state: never commit
+ytm-recs/config.toml
+**/browser.json
+**/oauth.json
+secrets.json
+*.sqlite3
+*.log
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc

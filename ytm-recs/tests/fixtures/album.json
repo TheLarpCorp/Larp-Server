@@ -1,0 +1,420 @@
+{
+ "title": "Homework",
+ "type": "Album",
+ "thumbnails": [
+  {
+   "url": "https://yt3.googleusercontent.com/1gXa4i8m_NecS7xNqLqzxy6rdOWBh_L6U91YYv5ULNdmvvYT1Pr6ld7_SyUs5L52pEQheVyfU9SnXUm9=w60-h60-l90-rj",
+   "width": 60,
+   "height": 60
+  },
+  {
+   "url": "https://yt3.googleusercontent.com/1gXa4i8m_NecS7xNqLqzxy6rdOWBh_L6U91YYv5ULNdmvvYT1Pr6ld7_SyUs5L52pEQheVyfU9SnXUm9=w120-h120-l90-rj",
+   "width": 120,
+   "height": 120
+  },
+  {
+   "url": "https://yt3.googleusercontent.com/1gXa4i8m_NecS7xNqLqzxy6rdOWBh_L6U91YYv5ULNdmvvYT1Pr6ld7_SyUs5L52pEQheVyfU9SnXUm9=w226-h226-l90-rj",
+   "width": 226,
+   "height": 226
+  },
+  {
+   "url": "https://yt3.googleusercontent.com/1gXa4i8m_NecS7xNqLqzxy6rdOWBh_L6U91YYv5ULNdmvvYT1Pr6ld7_SyUs5L52pEQheVyfU9SnXUm9=w544-h544-l90-rj",
+   "width": 544,
+   "height": 544
+  }
+ ],
+ "isExplicit": false,
+ "description": "Homework is the debut studio album by the French electronic music duo Daft Punk, released on 20 January 1997 by Virgin Records and Soma Quality Recordings. It was released in the US on 25 March 1997.\nDaft Punk received attention from major labels after releasing several popular singles on Soma Quality Recordings, and signed to Virgin in 1996. They initially planned to release the music as separate singles, but decided they had enough material for an album. The title Homework references the album having been recorded in a home studio.\nHomework charted in 14 countries, reaching number 3 on the French Albums Chart, number 150 on the US Billboard 200 and number 8 on the UK Albums Chart. \"Da Funk\" and \"Around the World\" became U.S. Billboard Hot Dance/Club Play number-one singles, and \"Around the World\" reached number 61 on the Billboard Hot 100. By February 2001, Homework had sold more than two million copies worldwide and received several gold and platinum certifications. It was influential on dance music and brought worldwide attention to French house.\n\nFrom Wikipedia (https://en.wikipedia.org/wiki/Homewor...) under Creative Commons Attribution CC-BY-SA 3.0 (https://creativecommons.org/licenses/...)",
+ "descriptionRuns": [
+  {
+   "text": "Homework is the debut studio album by the French electronic music duo Daft Punk, released on 20 January 1997 by Virgin Records and Soma Quality Recordings. It was released in the US on 25 March 1997.\nDaft Punk received attention from major labels after releasing several popular singles on Soma Quality Recordings, and signed to Virgin in 1996. They initially planned to release the music as separate singles, but decided they had enough material for an album. The title Homework references the album having been recorded in a home studio.\nHomework charted in 14 countries, reaching number 3 on the French Albums Chart, number 150 on the US Billboard 200 and number 8 on the UK Albums Chart. \"Da Funk\" and \"Around the World\" became U.S. Billboard Hot Dance/Club Play number-one singles, and \"Around the World\" reached number 61 on the Billboard Hot 100. By February 2001, Homework had sold more than two million copies worldwide and received several gold and platinum certifications. It was influential on dance music and brought worldwide attention to French house.\n\nFrom Wikipedia ("
+  },
+  {
+   "text": "https://en.wikipedia.org/wiki/Homewor...",
+   "url": "https://en.wikipedia.org/wiki/Homework_(Daft_Punk_album)"
+  },
+  {
+   "text": ") under Creative Commons Attribution CC-BY-SA 3.0 ("
+  },
+  {
+   "text": "https://creativecommons.org/licenses/...",
+   "url": "https://creativecommons.org/licenses/by-sa/3.0/legalcode"
+  },
+  {
+   "text": ")"
+  }
+ ],
+ "year": "1997",
+ "artists": [
+  {
+   "name": "Daft Punk",
+   "id": "UCRr1xG_2WIDs18a6cIiCxeA"
+  }
+ ],
+ "trackCount": 16,
+ "duration": "1 hour, 14 minutes",
+ "audioPlaylistId": "OLAK5uy_lAbfrCq-BVAU2Z2yAIjsEN0jwghzcAFSY",
+ "likeStatus": "INDIFFERENT",
+ "tracks": [
+  {
+   "videoId": "yuoghR-5-Xs",
+   "title": "Daftendirekt",
+   "artists": [
+    {
+     "name": "Daft Punk",
+     "id": "UCRr1xG_2WIDs18a6cIiCxeA"
+    }
+   ],
+   "album": "Homework",
+   "likeStatus": "INDIFFERENT",
+   "inLibrary": false,
+   "pinnedToListenAgain": false,
+   "feedbackTokens": {
+    "add": null,
+    "remove": "AB9zfpJRxKItDzku4nA-oOx3O7chBTpEmrzTzMrWeBRzJ1LPa6IqfIFZyujeEBmGF_I3m1G9kNQJXIsVUCQZKmR6NxKXS4BXxQ"
+   },
+   "thumbnails": null,
+   "isAvailable": true,
+   "isExplicit": false,
+   "videoType": "MUSIC_VIDEO_TYPE_OMV",
+   "views": "4.7M plays",
+   "communityVoteStatus": null,
+   "trackNumber": 1,
+   "duration": "2:45",
+   "duration_seconds": 165,
+   "creditsBrowseId": "MPTCH9gERrxL78U"
+  },
+  {
+   "videoId": "OzZAHvq_UqI",
+   "title": "WDPK 83.7 FM",
+   "artists": [
+    {
+     "name": "Daft Punk",
+     "id": "UCRr1xG_2WIDs18a6cIiCxeA"
+    }
+   ],
+   "album": "Homework",
+   "likeStatus": "INDIFFERENT",
+   "inLibrary": false,
+   "pinnedToListenAgain": false,
+   "feedbackTokens": {
+    "add": null,
+    "remove": "AB9zfpKNSVxgI6yPC9-8iNoPkn32gM-g-DNYOFZSzvFIawkW6Qj7NDxNLwC_gXhmb0BmVyp_4nmLbdIwUsj8If0_RFA6JpuVng"
+   },
+   "thumbnails": null,
+   "isAvailable": true,
+   "isExplicit": false,
+   "videoType": "MUSIC_VIDEO_TYPE_OMV",
+   "views": "2.4M plays",
+   "communityVoteStatus": null,
+   "trackNumber": 2,
+   "duration": "0:29",
+   "duration_seconds": 29,
+   "creditsBrowseId": "MPTClKScJ4GIWyE"
+  },
+  {
+   "videoId": "uURB-vo9rZ4",
+   "title": "Revolution 909",
+   "artists": [
+    {
+     "name": "Daft Punk",
+     "id": "UCRr1xG_2WIDs18a6cIiCxeA"
+    }
+   ],
+   "album": "Homework",
+   "likeStatus": "INDIFFERENT",
+   "inLibrary": false,
+   "pinnedToListenAgain": false,
+   "feedbackTokens": {
+    "add": null,
+    "remove": "AB9zfpILWqEp8ZosbicDsHY_I3qayJU5Hy1vtZNCorS3YID7Ckaz-7jGtKExvk0jHIucJ9W8OPq6IeGgL9PUA3xIToG86Yxt7A"
+   },
+   "thumbnails": null,
+   "isAvailable": true,
+   "isExplicit": false,
+   "videoType": "MUSIC_VIDEO_TYPE_OMV",
+   "views": "21M plays",
+   "communityVoteStatus": null,
+   "trackNumber": 3,
+   "duration": "5:36",
+   "duration_seconds": 336,
+   "creditsBrowseId": "MPTCKKd0eVQ5X_4"
+  },
+  {
+   "videoId": "PwILkY9gRrc",
+   "title": "Da Funk",
+   "artists": [
+    {
+     "name": "Daft Punk",
+     "id": "UCRr1xG_2WIDs18a6cIiCxeA"
+    }
+   ],
+   "album": "Homework",
+   "likeStatus": "INDIFFERENT",
+   "inLibrary": false,
+   "pinnedToListenAgain": false,
+   "feedbackTokens": {
+    "add": null,
+    "remove": "AB9zfpJyDpsXMxTopdmKrJI5ETCY2Slci1hEcXT1Ysumcpd-vt4v1CtKQR4ksUp_uqhcSuKpyZKUnBQT0QSpZ1WtyItbRLudKg"
+   },
+   "thumbnails": null,
+   "isAvailable": true,
+   "isExplicit": false,
+   "videoType": "MUSIC_VIDEO_TYPE_OMV",
+   "views": "47M plays",
+   "communityVoteStatus": null,
+   "trackNumber": 4,
+   "duration": "5:29",
+   "duration_seconds": 329,
+   "creditsBrowseId": "MPTCd7woYjGWs6k"
+  }
+ ],
+ "related_recommendations": [
+  {
+   "title": "You've Come a Long Way Baby",
+   "artists": [
+    {
+     "id": "UCNekatqy_ys1SX8NfjpwixA",
+     "name": "Fatboy Slim"
+    }
+   ],
+   "browseId": "MPREb_AgB11zOkQqj",
+   "audioPlaylistId": "OLAK5uy_m9fe8n2QO5XM01JVfcFTMABd3NRXHkTig",
+   "thumbnails": [
+    {
+     "url": "https://yt3.googleusercontent.com/Q7t3Ps65dK8MKfvoxTTc7YfJn7whALfS1ENDQPdxyM5RBqfVF1SEKL6gHPt9Q97W8CKB2gLrdAOMWYe8=w226-h226-l90-rj",
+     "width": 226,
+     "height": 226
+    },
+    {
+     "url": "https://yt3.googleusercontent.com/Q7t3Ps65dK8MKfvoxTTc7YfJn7whALfS1ENDQPdxyM5RBqfVF1SEKL6gHPt9Q97W8CKB2gLrdAOMWYe8=w544-h544-l90-rj",
+     "width": 544,
+     "height": 544
+    }
+   ],
+   "isExplicit": true,
+   "type": "Album"
+  },
+  {
+   "title": "Pieces Of The People We Love",
+   "artists": [
+    {
+     "id": "UCeNX7t0ZUTG5q2fek3LHzeA",
+     "name": "The Rapture"
+    }
+   ],
+   "browseId": "MPREb_v11sx1VBMuE",
+   "audioPlaylistId": "OLAK5uy_nf2EGNjmPu2cY8CIlEYzco7W_l-OJU-0I",
+   "thumbnails": [
+    {
+     "url": "https://yt3.googleusercontent.com/a8cZbBlBd0ZzK-MJEtPehYmV0RkNxuHE-5KZIJ7SaBxf6BdyVBjhkrQr4rRM_dsO1Lr4dw-Z0l0lJ7td=w226-h226-l90-rj",
+     "width": 226,
+     "height": 226
+    },
+    {
+     "url": "https://yt3.googleusercontent.com/a8cZbBlBd0ZzK-MJEtPehYmV0RkNxuHE-5KZIJ7SaBxf6BdyVBjhkrQr4rRM_dsO1Lr4dw-Z0l0lJ7td=w544-h544-l90-rj",
+     "width": 544,
+     "height": 544
+    }
+   ],
+   "isExplicit": true,
+   "type": "Album"
+  },
+  {
+   "title": "Climax (Original Motion Picture Soundtrack)",
+   "artists": [],
+   "browseId": "MPREb_aBiDtYV0YM9",
+   "audioPlaylistId": "OLAK5uy_lEybG1DtdTcR_h6WK6935T8OYYAOaEYLg",
+   "thumbnails": [
+    {
+     "url": "https://yt3.googleusercontent.com/znYnEYwK3AWBiW5bZdSekf0K0SkanbOfTWm8L5gDXBYn0N3DNhNoWSmR-H72dgV_zwf-4jaJeiP8pL8=w226-h226-l90-rj",
+     "width": 226,
+     "height": 226
+    },
+    {
+     "url": "https://yt3.googleusercontent.com/znYnEYwK3AWBiW5bZdSekf0K0SkanbOfTWm8L5gDXBYn0N3DNhNoWSmR-H72dgV_zwf-4jaJeiP8pL8=w544-h544-l90-rj",
+     "width": 544,
+     "height": 544
+    }
+   ],
+   "isExplicit": false,
+   "type": "Album"
+  },
+  {
+   "title": "Bricolage",
+   "artists": [
+    {
+     "id": "UCCbVPlwGMWlYTzFDyt5LUNQ",
+     "name": "Amon Tobin"
+    }
+   ],
+   "browseId": "MPREb_5ktOZiw7Q1n",
+   "audioPlaylistId": "OLAK5uy_mG6y75_NMM_rz6oZIqp6hKa_LqtL6nWBA",
+   "thumbnails": [
+    {
+     "url": "https://yt3.googleusercontent.com/MZ4MVB92AbQG2wOFCRUZg-dJJnT0FX3jWJubfLxDVY73I2z5MPIOfMr6Eh13SWBs6csOg64ZsJPNJvxH=w226-h226-s-l90-rj",
+     "width": 226,
+     "height": 226
+    },
+    {
+     "url": "https://yt3.googleusercontent.com/MZ4MVB92AbQG2wOFCRUZg-dJJnT0FX3jWJubfLxDVY73I2z5MPIOfMr6Eh13SWBs6csOg64ZsJPNJvxH=w544-h544-s-l90-rj",
+     "width": 544,
+     "height": 544
+    }
+   ],
+   "isExplicit": false,
+   "type": "Album"
+  },
+  {
+   "title": "Beaucoup Fish",
+   "artists": [
+    {
+     "id": "UCahiOREGlmLx7vi-35NbdBg",
+     "name": "Underworld"
+    }
+   ],
+   "browseId": "MPREb_15Y8L2V1Hvc",
+   "audioPlaylistId": "OLAK5uy_lDDRYag1YoqisNROPzNUG9GEoKAV9a-Go",
+   "thumbnails": [
+    {
+     "url": "https://yt3.googleusercontent.com/a9mUH6QKI8BYi_r_mJCS3skLdXhpWJHdpDrURrGicw0z-t2erQhOC4Grc4SliJQ5cQAZk8INY7L_6int=w226-h226-l90-rj",
+     "width": 226,
+     "height": 226
+    },
+    {
+     "url": "https://yt3.googleusercontent.com/a9mUH6QKI8BYi_r_mJCS3skLdXhpWJHdpDrURrGicw0z-t2erQhOC4Grc4SliJQ5cQAZk8INY7L_6int=w544-h544-l90-rj",
+     "width": 544,
+     "height": 544
+    }
+   ],
+   "isExplicit": false,
+   "type": "Album"
+  },
+  {
+   "title": "Heatwave",
+   "artists": [
+    {
+     "id": "UCAoGVyUtK3AHYwjJ0xDFbFw",
+     "name": "Phoenix"
+    }
+   ],
+   "browseId": "MPREb_yl6zFfK1mfz",
+   "audioPlaylistId": "OLAK5uy_mqHdK1uhVt-Kw0j2F82RGkUXgHDcDqU5M",
+   "thumbnails": [
+    {
+     "url": "https://yt3.googleusercontent.com/_KqnXPI1YwJGO3QNT2DsWmd9gjbtpxhbEeVzdy-QMruVZUurIEB1oUFmV8ujHMdXxkIBMMt-TWbu9xiV=w226-h226-l90-rj",
+     "width": 226,
+     "height": 226
+    },
+    {
+     "url": "https://yt3.googleusercontent.com/_KqnXPI1YwJGO3QNT2DsWmd9gjbtpxhbEeVzdy-QMruVZUurIEB1oUFmV8ujHMdXxkIBMMt-TWbu9xiV=w544-h544-l90-rj",
+     "width": 544,
+     "height": 544
+    }
+   ],
+   "isExplicit": false,
+   "type": "Single"
+  },
+  {
+   "title": "Vanishing Point",
+   "artists": [
+    {
+     "id": "UCxhWp1a-q00fDipFUQ22yBg",
+     "name": "Primal Scream"
+    }
+   ],
+   "browseId": "MPREb_lGxyARA2vxL",
+   "audioPlaylistId": "OLAK5uy_l-iXQlSe7m3p3V-EAXGd4pO3iQe1eFArE",
+   "thumbnails": [
+    {
+     "url": "https://yt3.googleusercontent.com/zCjedYPSHmRQ9h5OzWd9ct9vonX3qjZdcFSqPa47jgCZy4LVtrwkwSAZ_P1nUzmkTKWX6bW32nUgySRg=w226-h226-l90-rj",
+     "width": 226,
+     "height": 226
+    },
+    {
+     "url": "https://yt3.googleusercontent.com/zCjedYPSHmRQ9h5OzWd9ct9vonX3qjZdcFSqPa47jgCZy4LVtrwkwSAZ_P1nUzmkTKWX6bW32nUgySRg=w544-h544-l90-rj",
+     "width": 544,
+     "height": 544
+    }
+   ],
+   "isExplicit": false,
+   "type": "Album"
+  },
+  {
+   "title": "He Is the Voice I Hear",
+   "artists": [
+    {
+     "id": "UCFEPfeOLtHU2ZvPaYf64M1g",
+     "name": "The Blessed Madonna"
+    }
+   ],
+   "browseId": "MPREb_JIePhmAudhM",
+   "audioPlaylistId": "OLAK5uy_nUjkKzpKuG3W33JYNiAwYSu9-1rrt3ess",
+   "thumbnails": [
+    {
+     "url": "https://yt3.googleusercontent.com/dAz18OTx-PokRmkcJAR-1087cP0qUgfoShdIplsEO5zTi38sIcOIbQG3Kn2lT41qB0FPX01xLfKTEAOq=w226-h226-l90-rj",
+     "width": 226,
+     "height": 226
+    },
+    {
+     "url": "https://yt3.googleusercontent.com/dAz18OTx-PokRmkcJAR-1087cP0qUgfoShdIplsEO5zTi38sIcOIbQG3Kn2lT41qB0FPX01xLfKTEAOq=w544-h544-l90-rj",
+     "width": 544,
+     "height": 544
+    }
+   ],
+   "isExplicit": false,
+   "type": "EP"
+  },
+  {
+   "title": "Permutation",
+   "artists": [
+    {
+     "id": "UCCbVPlwGMWlYTzFDyt5LUNQ",
+     "name": "Amon Tobin"
+    }
+   ],
+   "browseId": "MPREb_W0NL1m22mde",
+   "audioPlaylistId": "OLAK5uy_m0hYMyaMOGATrofpKiJiIvUUAvHvGms8A",
+   "thumbnails": [
+    {
+     "url": "https://yt3.googleusercontent.com/ltCn5BTIpux9G3XqGfHISWDmPI8kgFfvebtC_qQ1eCu4BnTWEGw3iE_jDEG1ct4jJp16Wa0Y_doYBIs=w226-h226-l90-rj",
+     "width": 226,
+     "height": 226
+    },
+    {
+     "url": "https://yt3.googleusercontent.com/ltCn5BTIpux9G3XqGfHISWDmPI8kgFfvebtC_qQ1eCu4BnTWEGw3iE_jDEG1ct4jJp16Wa0Y_doYBIs=w544-h544-l90-rj",
+     "width": 544,
+     "height": 544
+    }
+   ],
+   "isExplicit": false,
+   "type": "Album"
+  },
+  {
+   "title": "Transparent Things",
+   "artists": [
+    {
+     "id": "UC9QNfSXYnDwPEdBWBOQXdZQ",
+     "name": "Fujiya & Miyagi"
+    }
+   ],
+   "browseId": "MPREb_SWOQGRaiypT",
+   "audioPlaylistId": "OLAK5uy_l6OZVo7yzuH2oOAcs5MOi7-q3ct3anvZA",
+   "thumbnails": [
+    {
+     "url": "https://yt3.googleusercontent.com/PLFJNZ8WMAU1XVxfA6h3ARYwxzmi177ehmvOVnpvdXsyhv4HjHPs0fVUpT2tbftj6j0gbkGXBPTWpqB7tQ=w226-h226-l90-rj",
+     "width": 226,
+     "height": 226
+    },
+    {
+     "url": "https://yt3.googleusercontent.com/PLFJNZ8WMAU1XVxfA6h3ARYwxzmi177ehmvOVnpvdXsyhv4HjHPs0fVUpT2tbftj6j0gbkGXBPTWpqB7tQ=w544-h544-l90-rj",
+     "width": 544,
+     "height": 544
+    }
+   ],
+   "isExplicit": false,
+   "type": "Album"
+  }
+ ],
+ "duration_seconds": 4453
+}

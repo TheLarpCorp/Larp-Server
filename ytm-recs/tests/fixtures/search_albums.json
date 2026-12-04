@@ -1,0 +1,119 @@
+[
+ {
+  "category": "Albums",
+  "resultType": "album",
+  "title": "Random Access Memories",
+  "type": "Album",
+  "playlistId": "OLAK5uy_kNhM2yaBTOVwrcZJepB1C9P3-n5_Sfy5c",
+  "duration": null,
+  "year": "2013",
+  "artists": [
+   {
+    "name": "Daft Punk",
+    "id": "UCRr1xG_2WIDs18a6cIiCxeA"
+   }
+  ],
+  "browseId": "MPREb_K8qWMWVqXGi",
+  "isExplicit": false,
+  "thumbnails": [
+   {
+    "url": "https://yt3.googleusercontent.com/N55arCGj69gtw6thXK8JUPisxoVYiwuIEQ7I6SGlkEyNcSJ7xIWPe76Vuu1SiUqRyx5w9qvR_zV8fV3CWQ=w60-h60-l90-rj",
+    "width": 60,
+    "height": 60
+   },
+   {
+    "url": "https://yt3.googleusercontent.com/N55arCGj69gtw6thXK8JUPisxoVYiwuIEQ7I6SGlkEyNcSJ7xIWPe76Vuu1SiUqRyx5w9qvR_zV8fV3CWQ=w120-h120-l90-rj",
+    "width": 120,
+    "height": 120
+   },
+   {
+    "url": "https://yt3.googleusercontent.com/N55arCGj69gtw6thXK8JUPisxoVYiwuIEQ7I6SGlkEyNcSJ7xIWPe76Vuu1SiUqRyx5w9qvR_zV8fV3CWQ=w226-h226-l90-rj",
+    "width": 226,
+    "height": 226
+   },
+   {
+    "url": "https://yt3.googleusercontent.com/N55arCGj69gtw6thXK8JUPisxoVYiwuIEQ7I6SGlkEyNcSJ7xIWPe76Vuu1SiUqRyx5w9qvR_zV8fV3CWQ=w544-h544-l90-rj",
+    "width": 544,
+    "height": 544
+   }
+  ]
+ },
+ {
+  "category": "Albums",
+  "resultType": "album",
+  "title": "Discovery",
+  "type": "Album",
+  "playlistId": "OLAK5uy_mz6eafmqdRHSaR4IwG0ll6J6rgv0_ZpGw",
+  "duration": null,
+  "year": "2001",
+  "artists": [
+   {
+    "name": "Daft Punk",
+    "id": "UCRr1xG_2WIDs18a6cIiCxeA"
+   }
+  ],
+  "browseId": "MPREb_7ltM34kr0mH",
+  "isExplicit": false,
+  "thumbnails": [
+   {
+    "url": "https://yt3.googleusercontent.com/qrY7xjdjqL0FEneZKHk845JeeFjdWOgexUa_BhsUxskJ2iflhzpbofqGJZBcPHDGU9JjoZflE4yn3P74=w60-h60-l90-rj",
+    "width": 60,
+    "height": 60
+   },
+   {
+    "url": "https://yt3.googleusercontent.com/qrY7xjdjqL0FEneZKHk845JeeFjdWOgexUa_BhsUxskJ2iflhzpbofqGJZBcPHDGU9JjoZflE4yn3P74=w120-h120-l90-rj",
+    "width": 120,
+    "height": 120
+   },
+   {
+    "url": "https://yt3.googleusercontent.com/qrY7xjdjqL0FEneZKHk845JeeFjdWOgexUa_BhsUxskJ2iflhzpbofqGJZBcPHDGU9JjoZflE4yn3P74=w226-h226-l90-rj",
+    "width": 226,
+    "height": 226
+   },
+   {
+    "url": "https://yt3.googleusercontent.com/qrY7xjdjqL0FEneZKHk845JeeFjdWOgexUa_BhsUxskJ2iflhzpbofqGJZBcPHDGU9JjoZflE4yn3P74=w544-h544-l90-rj",
+    "width": 544,
+    "height": 544
+   }
+  ]
+ },
+ {
+  "category": "Albums",
+  "resultType": "album",
+  "title": "Da Funk (Made Famous by Daft Punk)",
+  "type": "Single",
+  "playlistId": "OLAK5uy_l7oDWREMHAabHaMG17pMl3_NNHIfmFLh8",
+  "duration": null,
+  "year": "2023",
+  "artists": [
+   {
+    "name": "Best DJ Collection",
+    "id": "UCELrMP0mmUaVTlGL5n6v4uQ"
+   }
+  ],
+  "browseId": "MPREb_DEfEqLNkeUu",
+  "isExplicit": false,
+  "thumbnails": [
+   {
+    "url": "https://yt3.googleusercontent.com/osiJmcRQ_SFB0yR4B0REpL8edIwSw6FMrydC9nTNIC0ehnMpqtb8Vp2vOW0ZZi6qAe3KAZZIGJMHYp0j2g=w60-h60-l90-rj",
+    "width": 60,
+    "height": 60
+   },
+   {
+    "url": "https://yt3.googleusercontent.com/osiJmcRQ_SFB0yR4B0REpL8edIwSw6FMrydC9nTNIC0ehnMpqtb8Vp2vOW0ZZi6qAe3KAZZIGJMHYp0j2g=w120-h120-l90-rj",
+    "width": 120,
+    "height": 120
+   },
+   {
+    "url": "https://yt3.googleusercontent.com/osiJmcRQ_SFB0yR4B0REpL8edIwSw6FMrydC9nTNIC0ehnMpqtb8Vp2vOW0ZZi6qAe3KAZZIGJMHYp0j2g=w226-h226-l90-rj",
+    "width": 226,
+    "height": 226
+   },
+   {
+    "url": "https://yt3.googleusercontent.com/osiJmcRQ_SFB0yR4B0REpL8edIwSw6FMrydC9nTNIC0ehnMpqtb8Vp2vOW0ZZi6qAe3KAZZIGJMHYp0j2g=w544-h544-l90-rj",
+    "width": 544,
+    "height": 544
+   }
+  ]
+ }
+]

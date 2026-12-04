@@ -1,0 +1,77 @@
+[
+ {
+  "category": "Videos",
+  "resultType": "video",
+  "title": "Robot Rock",
+  "videoId": "sFZjqVnWBhc",
+  "videoType": "MUSIC_VIDEO_TYPE_OMV",
+  "isAvailable": true,
+  "duration": "3:17",
+  "year": null,
+  "artists": [
+   {
+    "name": "Daft Punk",
+    "id": "UCRr1xG_2WIDs18a6cIiCxeA"
+   }
+  ],
+  "views": "63M",
+  "duration_seconds": 197,
+  "thumbnails": [
+   {
+    "url": "https://i.ytimg.com/vi/sFZjqVnWBhc/hqdefault.jpg?sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg&rs=AMzJL3lvUdqwAOob3wmdf_B8e0CKu2-8xQ",
+    "width": 400,
+    "height": 225
+   }
+  ]
+ },
+ {
+  "category": "Videos",
+  "resultType": "video",
+  "title": "Daft Punk - Get Lucky (Feat. Pharrell Williams)",
+  "videoId": "DvE7O3bLQgE",
+  "videoType": "MUSIC_VIDEO_TYPE_UGC",
+  "isAvailable": true,
+  "duration": "6:09",
+  "year": null,
+  "artists": [
+   {
+    "name": "EXPO STORY",
+    "id": "UCjnU8DWcBQmmQyHETrOuniw"
+   }
+  ],
+  "views": "36M",
+  "duration_seconds": 369,
+  "thumbnails": [
+   {
+    "url": "https://i.ytimg.com/vi/DvE7O3bLQgE/hqdefault.jpg?sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg&rs=AMzJL3na1i2uLx3n-YGsx9X0dfqM_8RlQQ",
+    "width": 400,
+    "height": 225
+   }
+  ]
+ },
+ {
+  "category": "Videos",
+  "resultType": "video",
+  "title": "Daft Punk - Harder, Better, Faster, Stronger (Far Out Remix)",
+  "videoId": "9sjWU5dGcGI",
+  "videoType": "MUSIC_VIDEO_TYPE_UGC",
+  "isAvailable": true,
+  "duration": "3:49",
+  "year": null,
+  "artists": [
+   {
+    "name": "Trap Nation",
+    "id": "UCa10nxShhzNrCE1o2ZOPztg"
+   }
+  ],
+  "views": "144M",
+  "duration_seconds": 229,
+  "thumbnails": [
+   {
+    "url": "https://i.ytimg.com/vi/9sjWU5dGcGI/hqdefault.jpg?sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg&rs=AMzJL3nfEHhAfJJus1nMbOtZ43MFAAamLQ",
+    "width": 400,
+    "height": 225
+   }
+  ]
+ }
+]

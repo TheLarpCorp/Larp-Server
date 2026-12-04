@@ -1,0 +1,281 @@
+{
+ "owned": false,
+ "id": "RDCLAK5uy_nBE4bLuBHUXWZrF59ZrkPEToKt8M_I3Vc",
+ "privacy": "PUBLIC",
+ "description": "A mellow brew of everything from Americana to indie.",
+ "views": null,
+ "duration": "6 hours, 5 minutes",
+ "trackCount": 97,
+ "title": "Coffee Shop Blend",
+ "thumbnails": [
+  {
+   "url": "https://yt3.googleusercontent.com/CDt4RjHDGr0YiX6WxARTBFkdb9k9VsAIm88sJXZ7B3O1yMoS53kLS_dy8ZIKRrFRHHCB6OJePWU1GbY=w60-h60-l90-rj",
+   "width": 60,
+   "height": 60
+  },
+  {
+   "url": "https://yt3.googleusercontent.com/CDt4RjHDGr0YiX6WxARTBFkdb9k9VsAIm88sJXZ7B3O1yMoS53kLS_dy8ZIKRrFRHHCB6OJePWU1GbY=w120-h120-l90-rj",
+   "width": 120,
+   "height": 120
+  },
+  {
+   "url": "https://yt3.googleusercontent.com/CDt4RjHDGr0YiX6WxARTBFkdb9k9VsAIm88sJXZ7B3O1yMoS53kLS_dy8ZIKRrFRHHCB6OJePWU1GbY=w226-h226-l90-rj",
+   "width": 226,
+   "height": 226
+  },
+  {
+   "url": "https://yt3.googleusercontent.com/CDt4RjHDGr0YiX6WxARTBFkdb9k9VsAIm88sJXZ7B3O1yMoS53kLS_dy8ZIKRrFRHHCB6OJePWU1GbY=w544-h544-l90-rj",
+   "width": 544,
+   "height": 544
+  }
+ ],
+ "author": {
+  "name": "YouTube Music",
+  "id": null
+ },
+ "year": "2026",
+ "tracks": [
+  {
+   "videoId": "H-zVEnHB3_g",
+   "title": "Your Other Life",
+   "artists": [
+    {
+     "name": "Lord Huron",
+     "id": "UCHIqmk90GKurdVSG5cf-sFQ"
+    }
+   ],
+   "album": null,
+   "likeStatus": "INDIFFERENT",
+   "inLibrary": false,
+   "pinnedToListenAgain": false,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/H-zVEnHB3_g/hqdefault.jpg?sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg&rs=AMzJL3mp-SNM46uMeqWCLdhCwIh0CGlXuw",
+     "width": 400,
+     "height": 225
+    }
+   ],
+   "isAvailable": true,
+   "isExplicit": false,
+   "videoType": "MUSIC_VIDEO_TYPE_OMV",
+   "views": null,
+   "communityVoteStatus": null,
+   "duration": "4:48",
+   "duration_seconds": 288
+  },
+  {
+   "videoId": "HedhexHvLZs",
+   "title": "to each their dot",
+   "artists": [
+    {
+     "name": "Haley Heynderickx",
+     "id": "UCoaTCrGfCNAvjBp_Zy1Jkig"
+    },
+    {
+     "name": "Max García Conover",
+     "id": "UCLQ9GcSgUw_-QL0DIK4hQrw"
+    }
+   ],
+   "album": null,
+   "likeStatus": "INDIFFERENT",
+   "inLibrary": false,
+   "pinnedToListenAgain": false,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/HedhexHvLZs/hqdefault.jpg?sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg&rs=AMzJL3n4NGIbVepCnYQqE1Wd2oNnSK5_BQ",
+     "width": 400,
+     "height": 225
+    }
+   ],
+   "isAvailable": true,
+   "isExplicit": false,
+   "videoType": "MUSIC_VIDEO_TYPE_OMV",
+   "views": null,
+   "communityVoteStatus": null,
+   "duration": "3:07",
+   "duration_seconds": 187
+  },
+  {
+   "videoId": "LKroEZ9vVyw",
+   "title": "Swan Upon Leda (Official Lyric Video)",
+   "artists": [
+    {
+     "name": "Hozier",
+     "id": "UCA3Zs9A2IeetfGT3Omi9ivw"
+    }
+   ],
+   "album": null,
+   "likeStatus": "INDIFFERENT",
+   "inLibrary": false,
+   "pinnedToListenAgain": false,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/LKroEZ9vVyw/hqdefault.jpg?sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg&rs=AMzJL3lc6udEymgFRSGkAD4eeUTi2Fwsgw",
+     "width": 400,
+     "height": 225
+    }
+   ],
+   "isAvailable": true,
+   "isExplicit": false,
+   "videoType": "MUSIC_VIDEO_TYPE_OMV",
+   "views": null,
+   "communityVoteStatus": null,
+   "duration": "3:43",
+   "duration_seconds": 223
+  },
+  {
+   "videoId": "pNVo56WV5Nw",
+   "title": "Can You Afford To Lose Me? (Official Video)",
+   "artists": [
+    {
+     "name": "Holly Humberstone",
+     "id": "UCYcH-TJ6hQFIsqhqqZCSzRA"
+    }
+   ],
+   "album": null,
+   "likeStatus": "INDIFFERENT",
+   "inLibrary": false,
+   "pinnedToListenAgain": false,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/pNVo56WV5Nw/hqdefault.jpg?sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg&rs=AMzJL3l4HgcySOrffIYbsJsQbTMHwoR5nA",
+     "width": 400,
+     "height": 225
+    }
+   ],
+   "isAvailable": true,
+   "isExplicit": false,
+   "videoType": "MUSIC_VIDEO_TYPE_OMV",
+   "views": null,
+   "communityVoteStatus": null,
+   "duration": "4:03",
+   "duration_seconds": 243
+  },
+  {
+   "videoId": "jXpUsKqVDtw",
+   "title": "Forever (Official Audio)",
+   "artists": [
+    {
+     "name": "Joy Crookes",
+     "id": "UCaJzzZj8qhcj1FCTnXFbdhw"
+    }
+   ],
+   "album": null,
+   "likeStatus": "INDIFFERENT",
+   "inLibrary": false,
+   "pinnedToListenAgain": false,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/jXpUsKqVDtw/hqdefault.jpg?sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg&rs=AMzJL3lv5QugAjlvJe3Ge6c1TZGzaQqqmw",
+     "width": 400,
+     "height": 225
+    }
+   ],
+   "isAvailable": true,
+   "isExplicit": false,
+   "videoType": "MUSIC_VIDEO_TYPE_OMV",
+   "views": null,
+   "communityVoteStatus": null,
+   "duration": "3:19",
+   "duration_seconds": 199
+  },
+  {
+   "videoId": "r6H3pfSK3i4",
+   "title": "I Wish I Was",
+   "artists": [
+    {
+     "name": "The Avett Brothers",
+     "id": "UC4gVpVxWJmpR3dNZxzyKkrA"
+    }
+   ],
+   "album": {
+    "name": "True Sadness",
+    "id": "MPREb_BD3OlD4SgEI"
+   },
+   "likeStatus": "INDIFFERENT",
+   "inLibrary": false,
+   "pinnedToListenAgain": false,
+   "feedbackTokens": {
+    "add": null,
+    "remove": "AB9zfpI4nz3ZZKoSXffFfq4Ol7IX9yGvVu__6C71qroW-BsZtR7pUVTwy2hkIXlBT1Myzd4kOmVR9eenp7qyKuJ1tGy5yO0QVg"
+   },
+   "thumbnails": [
+    {
+     "url": "https://yt3.googleusercontent.com/2mFpO_tGpK02VTH5Kdh-csKjdt1KuueaFpl-smH-jeWI7yW_0iiCZWINPX9_H9pu0jep8qaHz_9uqhoh=w60-h60-l90-rj",
+     "width": 60,
+     "height": 60
+    },
+    {
+     "url": "https://yt3.googleusercontent.com/2mFpO_tGpK02VTH5Kdh-csKjdt1KuueaFpl-smH-jeWI7yW_0iiCZWINPX9_H9pu0jep8qaHz_9uqhoh=w120-h120-l90-rj",
+     "width": 120,
+     "height": 120
+    }
+   ],
+   "isAvailable": true,
+   "isExplicit": false,
+   "videoType": "MUSIC_VIDEO_TYPE_ATV",
+   "views": null,
+   "communityVoteStatus": null,
+   "duration": "5:17",
+   "duration_seconds": 317,
+   "creditsBrowseId": "MPTCr6H3pfSK3i4"
+  },
+  {
+   "videoId": "T0-2LJ4dvO8",
+   "title": "Line of Fire",
+   "artists": [
+    {
+     "name": "José González",
+     "id": "UCVKb7VKgr2i5X5cFZCF2gig"
+    }
+   ],
+   "album": null,
+   "likeStatus": "INDIFFERENT",
+   "inLibrary": false,
+   "pinnedToListenAgain": false,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/T0-2LJ4dvO8/hqdefault.jpg?sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg&rs=AMzJL3klF9xX4koEeLXuZgk3px6ObcKryg",
+     "width": 400,
+     "height": 225
+    }
+   ],
+   "isAvailable": true,
+   "isExplicit": false,
+   "videoType": "MUSIC_VIDEO_TYPE_OMV",
+   "views": null,
+   "communityVoteStatus": null,
+   "duration": "3:05",
+   "duration_seconds": 185
+  },
+  {
+   "videoId": "-h5xYZyBkDo",
+   "title": "Pink Balloon",
+   "artists": [
+    {
+     "name": "Samia",
+     "id": "UCsMu3BA5WhaWx0cmbulmlJw"
+    }
+   ],
+   "album": null,
+   "likeStatus": "INDIFFERENT",
+   "inLibrary": false,
+   "pinnedToListenAgain": false,
+   "thumbnails": [
+    {
+     "url": "https://i.ytimg.com/vi/-h5xYZyBkDo/hqdefault.jpg?sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg&rs=AMzJL3meF93s46KmIowm8MZ48Jgd-pCVkg",
+     "width": 400,
+     "height": 225
+    }
+   ],
+   "isAvailable": true,
+   "isExplicit": false,
+   "videoType": "MUSIC_VIDEO_TYPE_OMV",
+   "views": null,
+   "communityVoteStatus": null,
+   "duration": "2:31",
+   "duration_seconds": 151
+  }
+ ],
+ "duration_seconds": 21910
+}

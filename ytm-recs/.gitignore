@@ -1,0 +1,8 @@
+config.toml
+oauth.json
+browser.json
+*.sqlite3
+data/
+.venv/
+__pycache__/
+.pytest_cache/

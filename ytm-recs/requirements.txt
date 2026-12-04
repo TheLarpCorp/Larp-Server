@@ -1,0 +1,27 @@
+# Runtime, Python 3.12. Exact versions tested on 2026-12-04.
+ytmusicapi==1.12.4
+fastapi==0.165.1
+uvicorn==0.55.0
+pydantic==2.14.4
+pydantic_core==2.50.5
+starlette==1.10.0
+anyio==4.16.0
+annotated-doc==0.0.7
+annotated-types==0.8.0
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+h11==0.16.0
+click==8.5.1
+colorama==0.4.6
+idna==3.21
+requests==2.34.2
+urllib3==2.8.0
+certifi==2026.11.20
+charset-normalizer==3.5.3
+# downloader (yt-dlp[default] extras pinned explicitly)
+yt-dlp==2026.11.23
+yt-dlp-ejs==0.8.0
+brotli==1.2.1
+websockets==17.4
+pycryptodomex==3.24.2
+mutagen==1.48.1
