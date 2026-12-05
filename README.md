@@ -56,7 +56,7 @@ All commands are PowerShell. Run the ones marked **admin** from an administrator
 ### 1. Get the code
 
 ```powershell
-git clone <this repository's URL> C:\larpify
+git clone https://github.com/TheLarpCorp/Larp-Server.git C:\larpify
 cd C:\larpify
 ```
 
