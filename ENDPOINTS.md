@@ -51,6 +51,12 @@ Session rules applied to radio:
 - An artist skipped 3+ times is dropped until the service restarts.
 - Otherwise YouTube Music's own order is kept.
 
+### Artist pictures (Genius)
+
+| Method | Path | Returns |
+|---|---|---|
+| GET | `/artist/image?name=Juice%20WRLD` | `{name, genius_id, image_url, header_image_url, url}`. `image_url` = square profile picture, `header_image_url` = wide banner; either can be `null` when Genius has none. Genius has no logos. Cached 30 days (misses 1 day). 404 `NOT_FOUND` when Genius has no artist with that name; 400 `LOGIN_NOT_CONFIGURED` when `GENIUS_ACCESS_TOKEN` is missing. |
+
 ### Feedback
 
 | Method | Path | Body | Returns |
@@ -67,6 +73,7 @@ Session rules applied to radio:
 | GET | `/downloads` | all jobs, newest first |
 |  | priority | Optional `"priority": "now"|"normal"` on `POST /download` and `POST /download/queue`. Default: `"now"` for a 1-song job, else `"normal"`; radio prefetch is always `"normal"`. Items of `"now"` jobs are downloaded before any other queued item (the song in progress finishes; nothing is cancelled). Every job JSON has `priority`. |
 | GET | `/downloads/{job_id}` | `items[]` with `state: queued\|downloading\|done\|skipped\|failed`, `path`, `error` |
+| GET | `/downloadsong?video_id=` | The song as an **MP3 file** (`audio/mpeg`, `Content-Disposition: attachment; filename="Artist - Title.mp3"`), with tags and cover. LAME VBR V0, about 245 kbps. If the song is not in the library yet, it is downloaded first (ahead of other downloads), so the request can take 10–60 s; songs already in the library answer in under a second. Errors: 502 `UPSTREAM_ERROR` if the download or conversion fails, 422 without `video_id`. Open it as a link (`<a href=... download>`) or save the response body. |
 | GET | `/library/track/{video_id}` | `{video_id, path}`, or 404 if not downloaded |
 
 Every track returned by `/radio` and `/radio/more` (plus the seed) is queued for download automatically, so the next songs are on disk before the player reaches them. Music videos and uploads without an album are swapped for the official song (same title and artist); if there is none, the file is tagged as a one-track release named after the song (never "Unknown Album"). yt-dlp retries 3 times.

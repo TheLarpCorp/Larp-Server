@@ -7,6 +7,29 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 AUTH_MODES = ("oauth", "browser", "anonymous")
+ENV_KEYS = ("GENIUS_CLIENT_ID", "GENIUS_CLIENT_SECRET", "GENIUS_ACCESS_TOKEN")
+
+
+def parse_env(text: str) -> dict[str, str]:
+    """KEY=VALUE lines of a .env file; # comments, blank lines, optional quotes and "export " are allowed."""
+    out = {}
+    for line in text.splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        k, v = line.removeprefix("export ").split("=", 1)
+        v = v.strip()
+        if len(v) >= 2 and v[0] == v[-1] and v[0] in "\"'":
+            v = v[1:-1]
+        out[k.strip()] = v
+    return out
+
+
+def load_env(path: Path) -> dict[str, str]:
+    """.env next to config.toml; real environment variables win."""
+    env = parse_env(path.read_bytes().decode("utf-8-sig")) if path.exists() else {}
+    env.update({k: os.environ[k] for k in ENV_KEYS if os.environ.get(k)})
+    return env
 
 
 @dataclass
@@ -34,6 +57,9 @@ class Config:
     navidrome_url: str = "http://127.0.0.1:4533"
     navidrome_user: str = ""
     navidrome_password: str = ""
+    genius_client_id: str = ""
+    genius_client_secret: str = ""
+    genius_access_token: str = ""
     source: str = "defaults"
 
     @property
@@ -52,6 +78,10 @@ class Config:
 def load_config(path: str | Path | None = None) -> Config:
     p = Path(path or os.environ.get("YTM_RECS_CONFIG") or "config.toml")
     cfg = Config()
+    env = load_env(p.parent / ".env")
+    cfg.genius_client_id = env.get("GENIUS_CLIENT_ID", "")
+    cfg.genius_client_secret = env.get("GENIUS_CLIENT_SECRET", "")
+    cfg.genius_access_token = env.get("GENIUS_ACCESS_TOKEN", "")
     if not p.exists():
         return cfg
     # utf-8-sig: Notepad and PowerShell 5.1 write a BOM, which tomllib rejects

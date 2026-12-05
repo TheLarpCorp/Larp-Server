@@ -4,6 +4,7 @@ from __future__ import annotations
 import logging
 import threading
 import time
+from pathlib import Path
 from typing import Any, Callable
 
 from ytmusicapi import LikeStatus
@@ -58,6 +59,55 @@ class Recs:
         self.started = time.time()        # "session" for the artist-skip rule = this service run
         self._lock = threading.Lock()
         self._downloader = None
+        self._genius = None
+        self._mp3_lock = threading.Lock()
+
+    # ------------------------------------------------------------------ MP3 copy of a song (GET /downloadsong)
+    def song_mp3(self, video_id: str, wait_s: float = 300) -> tuple[Path, str]:
+        """Path of an MP3 copy of the song and the file name to offer. Songs not in the library yet are downloaded
+        first, ahead of other downloads (priority "now"), waiting up to wait_s."""
+        from .mp3 import mp3_filename, source_tags, to_mp3
+        video_id = (video_id or "").strip()
+        if not video_id:
+            raise ApiError("BAD_REQUEST", "video_id is required")
+        d = self.downloader
+        src = d.in_library(video_id)
+        if not src:
+            job = d.submit(video_id, "now")
+            deadline = time.time() + wait_s
+            while time.time() < deadline:
+                j = d.jobs.get(job["job_id"])
+                if j and j.finished:
+                    break
+                time.sleep(1)
+            item = d.jobs[job["job_id"]].items[0]
+            if item["state"] == "failed":
+                raise ApiError("UPSTREAM_ERROR", f"Download failed: {item.get('error')}")
+            src = item.get("path") if item["state"] in ("done", "skipped") else None
+            if not src:
+                raise ApiError("UPSTREAM_ERROR", f"Song is still downloading (job {job['job_id']}); try again shortly")
+        src_p = Path(src)
+        cache = Path(self.cfg.download_temp_dir) / "mp3"
+        dst = cache / f"{video_id}.mp3"
+        with self._mp3_lock:
+            if cache.exists():   # cached copies live one day
+                for old in cache.glob("*.mp3"):
+                    if time.time() - old.stat().st_mtime > 86400:
+                        old.unlink(missing_ok=True)
+            if not dst.exists() or dst.stat().st_mtime < src_p.stat().st_mtime:
+                try:
+                    to_mp3(src_p, dst, self.cfg.ffmpeg_path)
+                except Exception as e:  # noqa: BLE001
+                    raise ApiError("UPSTREAM_ERROR", f"MP3 conversion failed: {e}") from e
+        tags = source_tags(src_p)
+        return dst, mp3_filename(tags.get("artists"), tags.get("title"), video_id)
+
+    # ------------------------------------------------------------------ artist pictures (Genius)
+    def artist_image(self, name: str) -> dict:
+        if self._genius is None:
+            from .genius import Genius
+            self._genius = Genius(self.cfg.genius_access_token, self.cfg.config_dir / "genius.sqlite3")
+        return self._genius.artist_image((name or "").strip())
 
     # ------------------------------------------------------------------ downloads (yt-dlp -> music library)
     @property

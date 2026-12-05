@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 from fastapi import FastAPI, Query, Request
-from fastapi.responses import JSONResponse
+from fastapi.responses import FileResponse, JSONResponse
 from pydantic import BaseModel, Field
 
 from .config import Config
@@ -123,6 +123,16 @@ def create_app(cfg: Config, recs: Recs | None = None) -> FastAPI:
     @app.get("/downloads/{job_id}")
     def download_job(job_id: str):
         return r.download_job(job_id)
+
+    @app.get("/downloadsong")
+    def downloadsong(video_id: str):
+        """The song as an MP3 file (Content-Disposition: attachment). Downloads it first if it is not in the library."""
+        path, filename = r.song_mp3(video_id)
+        return FileResponse(path, media_type="audio/mpeg", filename=filename)
+
+    @app.get("/artist/image")
+    def artist_image(name: str):
+        return r.artist_image(name)
 
     @app.get("/library/track/{video_id}")
     def library_track(video_id: str):

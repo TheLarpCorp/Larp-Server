@@ -7,7 +7,7 @@ Python 3.12, Windows 10, LAN only.
 ## Install (exact commands)
 
 ```powershell
-cd C:\path\to\larpify\ytm-recs
+cd C:\larpify\ytm-recs
 & "C:\Program Files\Python312\python.exe" -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 Copy-Item config.example.toml config.toml
@@ -73,7 +73,7 @@ If auth fails at startup or a refresh fails later, the service logs `... Re-run 
 From an **administrator** PowerShell:
 
 ```powershell
-$dir = "C:\path\to\larpify\ytm-recs"
+$dir = "C:\larpify\ytm-recs"
 nssm install larpify-ytm-recs "$dir\.venv\Scripts\python.exe" "-m ytm_recs serve"
 nssm set larpify-ytm-recs AppDirectory $dir
 nssm set larpify-ytm-recs AppEnvironmentExtra "YTM_RECS_CONFIG=$dir\config.toml"
@@ -91,7 +91,7 @@ The service runs as LocalSystem, which can read `oauth.json` (SYSTEM is in its A
 YouTube changes its responses, and ytmusicapi releases fixes. `python -m ytm_recs update` runs `pip install -U ytmusicapi` and then `selftest`. **This leaves the pinned version.** Only schedule it if you prefer "latest" over "pinned":
 
 ```powershell
-schtasks /Create /TN "Larpify ytm-recs update" /SC DAILY /ST 04:30 /RU SYSTEM /TR "\"C:\path\to\larpify\ytm-recs\.venv\Scripts\python.exe\" -m ytm_recs --config \"C:\path\to\larpify\ytm-recs\config.toml\" update"
+schtasks /Create /TN "Larpify ytm-recs update" /SC DAILY /ST 04:30 /RU SYSTEM /TR "\"C:\larpify\ytm-recs\.venv\Scripts\python.exe\" -m ytm_recs --config \"C:\larpify\ytm-recs\config.toml\" update"
 ```
 
 Restart the service afterwards (`nssm restart larpify-ytm-recs`) to load the new version.

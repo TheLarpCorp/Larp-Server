@@ -21,7 +21,7 @@
     # the installer then falls back to LidarrFallbackBranch, which also has plugin support (verified 2026-12-04).
     LidarrBranch         = 'plugins'
     LidarrFallbackBranch = 'develop'
-    InstallTubifarry     = $true
+    InstallTubifarry     = $false
     TubifarryRepo        = 'https://github.com/TypNull/Tubifarry'
 
     # ---- Navidrome ----
